@@ -1,8 +1,8 @@
 # Recovery and Observability in a Reduced DEE Model
 
-Aleksey Salkutsan · ORCID [0009-0006-8717-0492](https://orcid.org/0009-0006-8717-0492) · computational research note v0.1.0 · 7 December 2026.
+Aleksey Salkutsan · ORCID [0009-0006-8717-0492](https://orcid.org/0009-0006-8717-0492) · computational research note v0.1.1 · 7 December 2026.
 
-[Zenodo DOI 10.5281/zenodo.24945481](https://doi.org/10.5281/zenodo.24945481) · [English reader](https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/dee-recovery-observability/en.html) · [Русский ридер](https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/dee-recovery-observability/) · [PDF](paper/DEE-Recovery-Observability-EN-v0.1.0.pdf).
+[Zenodo DOI 10.5281/zenodo.24945715](https://doi.org/10.5281/zenodo.24945715) · [English reader](https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/dee-recovery-observability/en.html) · [Русский ридер](https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/dee-recovery-observability/) · [PDF](paper/DEE-Recovery-Observability-EN-v0.1.1.pdf).
 
 ## Result and scope
 

@@ -7,7 +7,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.lib import colors
 from reportlab.lib.enums import TA_LEFT
 import html,re,fitz
-O=Path('outputs/dee-recovery-reader'); P=Path('outputs/DEE-Recovery-Observability-EN-v0.1.0.pdf')
+O=Path('outputs/dee-recovery-reader'); P=Path('outputs/DEE-Recovery-Observability-EN-v0.1.1.pdf')
 pdfmetrics.registerFont(TTFont('Arial','/System/Library/Fonts/Supplemental/Arial.ttf'))
 pdfmetrics.registerFont(TTFont('ArialBold','/System/Library/Fonts/Supplemental/Arial Bold.ttf'))
 pdfmetrics.registerFontFamily('Arial',normal='Arial',bold='ArialBold',italic='Arial',boldItalic='ArialBold')
@@ -27,8 +27,8 @@ def rich(el):
   if x.name not in ['sub','sup','b','i','br','link']:x.unwrap()
  return str(c).replace('\u2011','-').replace('\u2013','-').replace('\u2014','-')
 soup=BeautifulSoup((O/'en.html').read_text(),'html.parser');story=[]
-story+=[Paragraph('Recovery and Observability<br/>in a Reduced DEE Model',st['TitleA']),Paragraph('Held-out perturbations, phase-space recovery and prediction from sparse field sensors',st['H2A']),Paragraph('Aleksey Salkutsan · ORCID 0009-0006-8717-0492<br/>Computational research note v0.1.0 · 7 December 2026',st['BodyA']),Paragraph('Original DEE model and source code: Gerald T. Dahlberg Jr. Lina (AI assistant) contributed implementation, calculations, checks and reader preparation. No endorsement or co-authorship by Gerald is implied.',st['SmallA'])]
-story.append(Paragraph('Archive DOI: <link href="https://doi.org/10.5281/zenodo.24945481" color="#17623e">10.5281/zenodo.24945481</link><br/>Source and data: <link href="https://github.com/kernelpanic888/dee-recovery-observability" color="#17623e">github.com/kernelpanic888/dee-recovery-observability</link>',st['SmallA']))
+story+=[Paragraph('Recovery and Observability<br/>in a Reduced DEE Model',st['TitleA']),Paragraph('Held-out perturbations, phase-space recovery and prediction from sparse field sensors',st['H2A']),Paragraph('Aleksey Salkutsan · ORCID 0009-0006-8717-0492<br/>Computational research note v0.1.1 · 7 December 2026',st['BodyA']),Paragraph('Original DEE model and source code: Gerald T. Dahlberg Jr. Lina (AI assistant) contributed implementation, calculations, checks and reader preparation. No endorsement or co-authorship by Gerald is implied.',st['SmallA'])]
+story.append(Paragraph('Archive DOI: <link href="https://doi.org/10.5281/zenodo.24945715" color="#17623e">10.5281/zenodo.24945715</link><br/>Source and data: <link href="https://github.com/kernelpanic888/dee-recovery-observability" color="#17623e">github.com/kernelpanic888/dee-recovery-observability</link>',st['SmallA']))
 for sec in soup.select('main > section'):
  if sec.get('id')=='explore':continue
  for el in sec.find_all(['h2','h3','p','table','img','div'],recursive=True):
@@ -45,7 +45,7 @@ for sec in soup.select('main > section'):
  # Avoid rendering protocol JSON in the scientific PDF; protocol is distributed as a separate exact file.
 if not story:raise ValueError('empty')
 def footer(canvas,doc):
- canvas.saveState();canvas.setFont('Arial',8);canvas.setFillColor(colors.HexColor('#56685d'));canvas.drawString(48,27,'DEE recovery and observability · computational research note v0.1.0');canvas.drawRightString(548,27,str(doc.page));canvas.restoreState()
+ canvas.saveState();canvas.setFont('Arial',8);canvas.setFillColor(colors.HexColor('#56685d'));canvas.drawString(48,27,'DEE recovery and observability · computational research note v0.1.1');canvas.drawRightString(548,27,str(doc.page));canvas.restoreState()
 doc=SimpleDocTemplate(str(P),pagesize=(595.28,841.89),leftMargin=48,rightMargin=48,topMargin=44,bottomMargin=48,title='Recovery and Observability in a Reduced DEE Model',author='Aleksey Salkutsan');doc.build(story,onFirstPage=footer,onLaterPages=footer)
 d=fitz.open(P);R=Path('work/dahlberg/pdf-review');R.mkdir(exist_ok=True)
 for i,p in enumerate(d):p.get_pixmap(matrix=fitz.Matrix(1,1)).save(R/f'page-{i+1:02}.png')

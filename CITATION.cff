@@ -6,8 +6,8 @@ authors:
   - family-names: Salkutsan
     given-names: Aleksey
     orcid: "https://orcid.org/0009-0006-8717-0492"
-version: 0.1.0
+version: 0.1.1
 date-released: 2026-12-07
-doi: 10.5281/zenodo.24945481
+doi: 10.5281/zenodo.24945715
 url: "https://github.com/kernelpanic888/dee-recovery-observability"
 license: CC-BY-4.0
