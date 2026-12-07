@@ -1,0 +1,50 @@
+{
+  "title": "Recovery and Observability in a Reduced DEE Model",
+  "version": "0.1.1",
+  "concept_doi": "10.5281/zenodo.24945480",
+  "repository": "https://github.com/kernelpanic888/dee-recovery-observability",
+  "release": "https://github.com/kernelpanic888/dee-recovery-observability/releases/tag/v0.1.1",
+  "reader_ru": "https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/dee-recovery-observability/",
+  "reader_en": "https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/dee-recovery-observability/en/",
+  "site_version": 247,
+  "site_source_commit": "dd4f5397bb0052be9e9eed9a18ceed3ac0fc19e1",
+  "deployment_id": "appgdep_6b16e5d8d4e88191acf61a52e40b10ed",
+  "deployment_status": "succeeded",
+  "public_site_source_commit": "f13b3c641e4762682ff64424fef75aff208e5b29",
+  "numerical_results_unchanged": true,
+  "pdf_pages": 5,
+  "pdf_all_pages_visually_reviewed": true,
+  "english_public_route_verified": true,
+  "public_graph_controls_verified": true,
+  "bibliography_entries": 12,
+  "files": [
+    {
+      "name": "DEE-Recovery-Observability-EN-v0.1.1.html",
+      "bytes": 523709,
+      "md5": "bb43461358c744c098b7464fa0a0224a",
+      "sha256": "defd316f4494819386f8bb6c15910526a7674a4ef10c260b483c17b528bbc6fa"
+    },
+    {
+      "name": "DEE-Recovery-Observability-RU-v0.1.1.html",
+      "bytes": 537994,
+      "md5": "6547eec5bc21d582604db3796b50d415",
+      "sha256": "cb9029b8016e6cecf0aafcd734b35061e6ae67fa6f3f580931524af8a974bdc8"
+    },
+    {
+      "name": "DEE-Recovery-Observability-v0.1.1.zip",
+      "bytes": 7084754,
+      "md5": "7e7bb9aa8cd5f4995a2624caac8a58e5",
+      "sha256": "0e0f304f67c0b00a3c80bf516f0bf3f51e9b0befbc4ec9c1654413201a9b5f5c"
+    },
+    {
+      "name": "DEE-Recovery-Observability-EN-v0.1.1.pdf",
+      "bytes": 166779,
+      "md5": "9fdda66dd8687e67a13c856b243faa68",
+      "sha256": "db0822ad590599f4b13fb663ff43460289442032d11912f745c702e8a18f7775"
+    }
+  ],
+  "doi": "10.5281/zenodo.24945715",
+  "zenodo_state": "done",
+  "zenodo_file_checksums_verified": true,
+  "zenodo_references_verified": 12
+}
