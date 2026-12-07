@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+
 <html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="Independent computational research note: held-out perturbations, recovery and sparse-sensor prediction in the reduced radial DEE model." name="description"/><title>Recovery and Observability in a Reduced DEE Model | Chertogi Razuma</title><style>:root{color-scheme:dark;--bg:#06100d;--panel:#0b1c16;--ink:#e0eee6;--soft:#a4bcae;--line:#224334;--green:#73edaa;--gold:#edca85;--red:#fa9f98;--blue:#8ebeff}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}body{margin:0;color:var(--ink);background:radial-gradient(ellipse at 80% 0,#12382b66,transparent 45%),linear-gradient(#17312538 1px,transparent 1px),linear-gradient(90deg,#17312538 1px,transparent 1px),var(--bg);background-size:auto,44px 44px,44px 44px,auto;font:17px/1.65 ui-sans-serif,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}a{color:var(--green);text-underline-offset:4px}a:hover{color:white}header{border-bottom:1px solid var(--line);background:#06100deb;position:sticky;top:0;z-index:10;backdrop-filter:blur(16px)}.top{max-width:1220px;margin:auto;padding:14px 28px;display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{font-weight:750;text-decoration:none;letter-spacing:.03em}.tag,.eyebrow{font:13px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.13em;color:var(--green)}.tag{border:1px solid var(--line);padding:4px 10px;border-radius:20px}.wrap{max-width:1160px;margin:auto;padding:0 28px}main{padding-bottom:80px}.hero{padding:80px 0 42px;display:grid;grid-template-columns:1.3fr 1fr;gap:36px;align-items:center}h1{font-size:clamp(38px,5.5vw,68px);line-height:1.06;letter-spacing:-.045em;margin:20px 0 24px;font-weight:650}h1 em{font-style:normal;color:var(--green)}.lead{font-size:21px;color:var(--soft);max-width:720px}.meta{color:var(--soft);font-size:14px;margin-top:24px}.hero-art{width:100%;height:auto}.subnav{display:flex;flex-wrap:wrap;gap:10px 24px;padding:22px 0 32px;border-bottom:1px solid var(--line)}.subnav a{font-size:15px;text-decoration:none;color:var(--soft)}section{padding:52px 0;border-bottom:1px solid var(--line)}h2{font-size:clamp(28px,3vw,40px);line-height:1.18;letter-spacing:-.025em;margin:0 0 24px}h3{font-size:22px;line-height:1.3;margin:0 0 12px}p{margin:12px 0 18px}.reading{max-width:840px}.muted{color:var(--soft)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{padding:24px;background:linear-gradient(135deg,#10281e,#0a1813);border:1px solid var(--line);border-radius:16px}.big{font-size:45px;line-height:1.15;letter-spacing:-.04em;color:var(--green);font-weight:650;display:block;margin:10px 0}.card p{font-size:15px;color:var(--soft);margin-bottom:0}.note{border-left:3px solid var(--green);background:#0d281d70;padding:18px 22px;margin:26px 0}.boundary{border:1px solid #783e3a;background:#28151180;border-radius:14px;padding:22px}.boundary strong{color:var(--red)}.formula{font:clamp(17px,2.4vw,25px)/1.8 ui-monospace,monospace;color:var(--green);padding:26px;background:#030b08;border:1px solid var(--line);border-radius:14px;overflow:auto}.two{display:grid;grid-template-columns:1fr 1fr;gap:26px}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:15px;margin:18px 0 8px}th{text-align:left;color:var(--soft);font-size:13px;letter-spacing:.025em;font-weight:500}th,td{padding:14px 14px;border-bottom:1px solid var(--line)}td:first-child,th:first-child{padding-left:0}td.num{font-family:ui-monospace,monospace;color:var(--green)}.controls{display:flex;flex-wrap:wrap;gap:16px;margin:20px 0}label{font-size:14px;color:var(--soft);display:grid;gap:6px;flex:1;min-width:170px}select,button{font:inherit;background:#10261c;color:var(--ink);border:1px solid #386047;border-radius:8px;padding:10px 14px}select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#73edaa 50%),linear-gradient(135deg,#73edaa 50%,transparent 50%);background-position:calc(100% - 19px) 50%,calc(100% - 14px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:32px}button{cursor:pointer}select:focus,button:focus,a:focus{outline:2px solid var(--green);outline-offset:3px}.chartbox{background:#07150f;border:1px solid var(--line);border-radius:14px;padding:18px;margin:16px 0}.chart{width:100%;height:auto;display:block;overflow:visible}.chart text{fill:var(--soft);font:13px ui-sans-serif,sans-serif}.legend{display:flex;gap:20px;flex-wrap:wrap;font-size:14px;margin:10px 0}.legend span:before{content:'';display:inline-block;width:20px;height:3px;background:var(--c);vertical-align:middle;margin-right:8px}.resultline{font-size:15px;color:var(--soft);padding:12px 0}.sources{display:grid;gap:14px}.sources a{overflow-wrap:anywhere}footer{padding:40px 0;font-size:14px;color:var(--soft)}.downloads{display:flex;gap:14px;flex-wrap:wrap}.downloads a{display:inline-block;padding:10px 16px;border:1px solid var(--line);border-radius:8px;text-decoration:none}.english{color:var(--soft)}.small{font-size:14px}.status{color:var(--gold)}@media(max-width:800px){.hero,.two{grid-template-columns:1fr}.hero{padding-top:45px}.hero-art{max-height:280px}.grid{grid-template-columns:1fr}.wrap{padding:0 20px}.top{padding:12px 20px}.tag{font-size:11px}section{padding:36px 0}.big{font-size:38px}th,td{padding:11px 9px}}@media print{ :root{color-scheme:light;--bg:#fff;--ink:#14231c;--soft:#46564d;--line:#cbd6cf;--green:#166a40;--red:#9c2924;--blue:#235e97;--gold:#8b6718}body{background:white;font-size:11pt}header{position:static;background:white}.wrap{max-width:none;padding:0}.hero{padding-top:20px}h1{font-size:34pt}.hero-art{max-height:230px}.card,.chartbox,.formula,.note,.boundary{background:white}.subnav,.controls,button,.downloads{display:none}section{padding:24px 0;break-inside:avoid}.chartbox{break-inside:avoid}.grid{grid-template-columns:repeat(3,1fr)}a{color:#166a40}footer{padding:20px 0}}
 
 code{overflow-wrap:anywhere;word-break:break-word}img{max-width:100%}
@@ -6,644 +7,643 @@ code{overflow-wrap:anywhere;word-break:break-word}img{max-width:100%}
 .reference{padding:18px 0;border-bottom:1px solid var(--line);scroll-margin-top:85px}.reference h3{font-size:18px;line-height:1.55}.reference p,.citations{font-size:14px;color:var(--soft)}.citations{margin-top:24px}
 
 .embedded-protocol{margin:24px 0}.embedded-protocol summary{cursor:pointer;color:var(--green)}.embedded-protocol pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;border:1px solid var(--line);padding:20px;border-radius:12px}
-</style><link rel="canonical" href="https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/dee-recovery-observability/en/"><link rel="alternate" hreflang="ru" href="https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/dee-recovery-observability/index.html"><link rel="alternate" hreflang="en" href="https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/dee-recovery-observability/en/"></head><body>
-<header><div class="top"><a class="brand" href="https://chertogi-razuma-research.kernelpanic888.chatgpt.site/#research-entry">Chertogi Razuma</a><span class="tag">Computational research note · v0.1.1 · 7 Dec 2026</span></div></header><div class="wrap" style="padding-top:12px"><a href="https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/dee-recovery-observability/index.html">Русский</a></div>
+</style><link href="https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/dee-recovery-observability/en/" rel="canonical"/><link href="https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/dee-recovery-observability/index.html" hreflang="ru" rel="alternate"/><link href="https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/dee-recovery-observability/en/" hreflang="en" rel="alternate"/><style id="language-switch-style">.language-switch{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:999px;white-space:nowrap;flex-shrink:0}.language-switch a{font:600 14px/1.2 ui-sans-serif,sans-serif;text-decoration:none;padding:7px 12px;border-radius:999px;color:var(--soft)}.language-switch a[aria-current="page"]{background:var(--green);color:#06100d}.language-switch a:hover{background:#234e39;color:#fff}.language-switch a[aria-current="page"]:hover{background:var(--green);color:#06100d}@media(max-width:700px){.top{flex-wrap:wrap;gap:10px}.top .tag{order:3;flex-basis:100%;width:max-content;text-align:center}.language-switch{margin-left:auto}}</style></head><body>
+<header><div class="top"><a class="brand" href="https://chertogi-razuma-research.kernelpanic888.chatgpt.site/#research-entry">Chertogi Razuma</a><nav aria-label="Reader language" class="language-switch"><a aria-label="Русская версия" href="https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/dee-recovery-observability/" hreflang="ru" lang="ru">RU</a><a aria-current="page" aria-label="English version" href="https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/dee-recovery-observability/en/" hreflang="en" lang="en">EN</a></nav><span class="tag">Computational research note · v0.1.1 · 7 Dec 2026</span></div></header>
 <main class="wrap"><div class="hero"><div><div class="eyebrow">DEE × TMI · FIP · IPD</div><h1>Returning to a state.<br/><em>Observing the return.</em></h1><p class="lead">Recovery, conservation and prediction from sparse sensors after a finite perturbation.</p><p class="meta">Original DEE model: Gerald T. Dahlberg Jr.<br/>Independent study: Aleksey Salkutsan, with Lina (AI assistance)</p></div>
 <svg aria-label="Schematic: full field state and three point observations" class="hero-art" role="img" viewbox="0 0 440 350"><defs><radialgradient id="glow"><stop stop-color="#60ecaa" stop-opacity=".2"></stop><stop offset="1" stop-color="#60ecaa" stop-opacity="0"></stop></radialgradient><lineargradient id="wave"><stop stop-color="#20563d"></stop><stop offset=".5" stop-color="#82f6b8"></stop><stop offset="1" stop-color="#20563d"></stop></lineargradient></defs><circle cx="225" cy="170" fill="url(#glow)" r="175"></circle><g fill="none" stroke="#2b6148"><ellipse cx="220" cy="170" rx="172" ry="88"></ellipse><ellipse cx="220" cy="170" rx="135" ry="68"></ellipse><ellipse cx="220" cy="170" rx="93" ry="47"></ellipse><path d="M50 170H390M220 80V260" stroke-dasharray="3 7"></path></g><path d="M44 190C82 190 96 190 113 180S138 90 164 93 183 227 215 223 249 139 279 150 309 186 396 186" fill="none" stroke="url(#wave)" stroke-width="3"></path><g fill="#76f0ac" stroke="#06100d" stroke-width="4"><circle cx="115" cy="179" r="7"></circle><circle cx="220" cy="222" r="7"></circle><circle cx="326" cy="183" r="7"></circle></g><g stroke="#6db98c" stroke-dasharray="3 5"><path d="M115 188V287M220 230V287M326 192V287"></path></g><g fill="#b5d3c0" font-family="monospace" font-size="14"><text text-anchor="middle" x="115" y="310">ρ(r₁)</text><text text-anchor="middle" x="220" y="310">ρ(r₂)</text><text text-anchor="middle" x="326" y="310">ρ(r₃)</text><text fill="#78efad" text-anchor="middle" x="220" y="38">X = (ρ, ∂ₜρ)</text></g></svg></div>
-<div class="note" id="archive"><strong>Publication and reproduction · v0.1.1</strong><br><a href="https://doi.org/10.5281/zenodo.24945715">Zenodo · DOI 10.5281/zenodo.24945715</a> · <a href="https://github.com/kernelpanic888/dee-recovery-observability">GitHub</a> · <a href="https://github.com/kernelpanic888/dee-recovery-observability/archive/refs/tags/v0.1.1.zip">ZIP · GitHub v0.1.1</a> · <a href="https://zenodo.org/records/24945715/files/DEE-Recovery-Observability-EN-v0.1.1.pdf?download=1">PDF · English · Zenodo</a></div><nav aria-label="Разделы" class="subnav"><a href="#finding">Findings</a><a href="#model">Model</a><a href="#protocol">Protocol</a><a href="#comparison">Prediction</a><a href="#explore">Trajectories</a><a href="#bridge">Connections</a><a href="#limits">Limits</a><a href="#sources">References</a></nav>
+<div class="note" id="archive"><strong>Publication and reproduction · v0.1.1</strong><br/><a href="https://doi.org/10.5281/zenodo.24945715">Zenodo · DOI 10.5281/zenodo.24945715</a> · <a href="https://github.com/kernelpanic888/dee-recovery-observability">GitHub</a> · <a href="https://github.com/kernelpanic888/dee-recovery-observability/archive/refs/tags/v0.1.1.zip">ZIP · GitHub v0.1.1</a> · <a href="https://zenodo.org/records/24945715/files/DEE-Recovery-Observability-EN-v0.1.1.pdf?download=1">PDF · English · Zenodo</a></div><nav aria-label="Разделы" class="subnav"><a href="#finding">Findings</a><a href="#model">Model</a><a href="#protocol">Protocol</a><a href="#comparison">Prediction</a><a href="#explore">Trajectories</a><a href="#bridge">Connections</a><a href="#limits">Limits</a><a href="#sources">References</a></nav>
 <section id="finding"><div class="eyebrow">Held-out computational test</div><h2>Recovery concerns the state.<br/>Recognition depends on observation.</h2><p class="reading">We independently study the published reduced radial DEE matter model on a fixed background. The task is to distinguish bounded motion from sustained return toward a reference state, and to quantify how much predictive accuracy is lost when the observer sees only a few field sensors.</p><div class="grid"><div class="card"><span class="big">48</span><h3>held-out conditions</h3><p>Four signed amplitudes, six spatial profiles, two initial channels.</p></div><div class="card"><span class="big">3 / 7</span><h3>field sensors</h3><p>Fixed positions. No direct velocity measurements. No measurement noise.</p></div><div class="card"><span class="big">3</span><h3>spatial resolutions</h3><p>401, 801 and 1601 nodes. 192 nonlinear trajectories including calibration and controls.</p></div></div><div class="note"><strong>No sustained recovery was detected in 48/48 undamped held-out conditions by t = 40.</strong> All eight separately modified damped controls recovered. This classification agrees across the three grids. Seven sensors outperform three in this protocol, but do not match the forecast based on the exact full initial state.</div></section>
 <section id="model"><div class="eyebrow">Exact computational scope</div><h2>Radial matter response on a fixed background</h2><div class="formula">ρ<sub>tt</sub> = ρ<sub>rr</sub> + ρ<sub>r</sub>/r − λρ(ρ² − ρ<sub>*</sub>²)<br/>λ = 4;  ρ<sub>*</sub>² = 0.945;  0.5 ≤ r ≤ 8</div><p>The phase-space state is X = (ρ, π), with π = ∂<sub>t</sub>ρ. A measurement map may retain only ρ at selected radii. Two states can have the same instantaneous field and different velocities, so identical snapshots do not determine the same future.</p><p>The original annular Neumann boundary stencil and homogeneous transport invariants are retained. The radial reduction has no explicit damping. Neither the transport phase fields nor the spacetime metric are evolved. Helical modes and gravitational backreaction lie outside this experiment.</p><div class="note">Before extending the experiment, the original t = 8 checkpoint was rerun on all four published grids and all returned metrics matched the archived values exactly. The new implementation evolves perturbations with an algebraically expanded force and synchronized velocity-Verlet stepping.</div><p class="citations">Action and local branch: <a href="#ref-D1">D1</a>. Executable radial reduction: <a href="#ref-D3">D3</a>.</p></section>
 <section id="protocol"><div class="eyebrow">Frozen before the held-out calculations</div><h2>Calibration, prediction and new perturbations</h2><div class="two"><div class="card"><h3>Calibration: 8 trajectories</h3><p>Gaussian width 0.55, centre r = 3; amplitudes ±0.01 and ±0.02; separate initial displacement and initial velocity perturbations.</p></div><div class="card"><h3>Held-out test: 48 trajectories</h3><p>Amplitudes ±0.05 and ±0.10; six profiles; both initial channels. Profiles: original Gaussian, wider Gaussian, shifted Gaussian, double Gaussian, dipole and oscillatory Gaussian.</p></div></div><p>Profiles are normalized to unit maximum magnitude on each grid. The wider Gaussian has width 0.8; the shifted profile is centred at r = 5; the double profile uses centres 2.5 and 5; the dipole uses centres 2.5 and 3.5. The oscillatory profile is a width-0.8 Gaussian multiplied by cos[8(r − 3)]. Initial velocity perturbations are π = m A f(r), where m² = 7.56.</p><p>Sensor positions are r<sub>j</sub> = 0.5 + 7.5j/(k + 1), j = 1…k, with k = 3 or 7. Only field histories at t ≤ 1 enter reconstruction. Sixteen fixed cosine modes represent each initial component, giving 32 coefficients. Ridge regularization is selected using the eight calibration trajectories and their later outcomes; no held-out outcomes enter selection. The same values are selected on all grids: 10<sup>-6</sup> for three sensors and 10<sup>-4</sup> for seven.</p><p>All forecasts use the linearized radial DEE equation. The exact-full-state reference propagates the true initial field and velocity without basis truncation. A separate full-state control projects both initial components into the same 16-mode basis using weighted least squares. It separates part of the representation error from sensor information loss; its projection norm does not include the gradient.</p><div class="formula">d(X, X<sub>*</sub>) = ‖(ρ − ρ<sub>*</sub>, π/m, ∂<sub>r</sub>ρ/m)‖<sub>L²(r dr)</sub><br/>Recovery: d(t)/d(0) ≤ 0.1 continuously over sampled duration ≥ 5/m ≈ 1.82<br/>Search begins at nominal t = 1; horizon T = 40</div><p>Diagnostics are sampled approximately every 0.05. Integration uses Δt ≤ 0.2Δr. Early sensor sampling is floored to integration steps so that it never exceeds t = 1. Final observation times are 0.997469, 0.999344 and 0.999367 on the three grids. A preliminary nearest-step sampling issue was corrected and the entire test rerun; the original frozen protocol was unchanged. Initial normalization d(0) is audit knowledge, not inferred from sensors.</p><div class="boundary"><strong>Separate detector controls:</strong> eight additional trajectories include explicit damping γ = 1. They test whether the criterion recognizes sustained recovery. They are a different model and provide no recovery evidence for the original conservative DEE reduction.</div><p class="small muted">Frozen protocol SHA-256: <code>41e5168a4059e901274f680127a24c733bec0aab633831551050c24622466ae0</code></p><p class="citations">Recovery framework: <a href="#ref-D2">D2</a>. Calibration versus held-out testing: methodological connection to <a href="#ref-S5">S5 · FIP-12</a>.</p></section>
-<section id="comparison"><div class="eyebrow">Held-out trajectory accuracy</div><h2>The cost of incomplete observation</h2><p>The error is the time RMS of the full-state distance between forecast and computed nonlinear trajectory over 8 ≤ t ≤ 40, divided by the initial perturbation norm, then averaged over 48 conditions. It is an error ratio, not a probability or classification accuracy.</p><div id="en-results"><div class="tablewrap"><table><thead><tr><th>Nodes</th><th>Full state</th><th>Full / 16 modes</th><th>3 sensors</th><th>7 sensors</th><th>Recovery / control</th></tr></thead><tbody><tr><td>401</td><td>0.078</td><td>0.235</td><td>2.848</td><td>0.628</td><td>0/48 · 8/8</td></tr><tr><td>801</td><td>0.078</td><td>0.235</td><td>2.856</td><td>0.625</td><td>0/48 · 8/8</td></tr><tr><td>1601</td><td>0.078</td><td>0.235</td><td>2.856</td><td>0.625</td><td>0/48 · 8/8</td></tr></tbody></table></div></div><p>At 801 nodes, seven sensors improve mean error by a factor of 4.57 relative to three sensors and are better in all 48 cases. However, the oscillatory profile is outside the chosen 16-mode representation: its carrier wavenumber is 8, whereas the highest basis wavenumber is approximately 6.28. This is a representation and distribution-shift stress test, not a proof of a fundamental seven-sensor limit.</p><p>A post-hoc equilibrium-only forecast has mean error 1.001. The three-sensor mean is worse than that baseline; the seven-sensor mean is better. This extra baseline was not used for parameter selection. No sustained false recovery reports were produced by the raw sensor-RMS proxy in the undamped held-out conditions.</p><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792pt" height="331.2pt" viewBox="0 0 792 331.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
- <metadata>
-  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
-   <cc:Work>
-    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-07T17:32:12.453971</dc:date>
-    <dc:format>image/svg+xml</dc:format>
-    <dc:creator>
-     <cc:Agent>
-      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
-     </cc:Agent>
-    </dc:creator>
-   </cc:Work>
-  </rdf:RDF>
- </metadata>
- <defs>
-  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
- </defs>
- <g id="figure_1">
-  <g id="patch_1">
-   <path d="M 0 331.2 
+<section id="comparison"><div class="eyebrow">Held-out trajectory accuracy</div><h2>The cost of incomplete observation</h2><p>The error is the time RMS of the full-state distance between forecast and computed nonlinear trajectory over 8 ≤ t ≤ 40, divided by the initial perturbation norm, then averaged over 48 conditions. It is an error ratio, not a probability or classification accuracy.</p><div id="en-results"><div class="tablewrap"><table><thead><tr><th>Nodes</th><th>Full state</th><th>Full / 16 modes</th><th>3 sensors</th><th>7 sensors</th><th>Recovery / control</th></tr></thead><tbody><tr><td>401</td><td>0.078</td><td>0.235</td><td>2.848</td><td>0.628</td><td>0/48 · 8/8</td></tr><tr><td>801</td><td>0.078</td><td>0.235</td><td>2.856</td><td>0.625</td><td>0/48 · 8/8</td></tr><tr><td>1601</td><td>0.078</td><td>0.235</td><td>2.856</td><td>0.625</td><td>0/48 · 8/8</td></tr></tbody></table></div></div><p>At 801 nodes, seven sensors improve mean error by a factor of 4.57 relative to three sensors and are better in all 48 cases. However, the oscillatory profile is outside the chosen 16-mode representation: its carrier wavenumber is 8, whereas the highest basis wavenumber is approximately 6.28. This is a representation and distribution-shift stress test, not a proof of a fundamental seven-sensor limit.</p><p>A post-hoc equilibrium-only forecast has mean error 1.001. The three-sensor mean is worse than that baseline; the seven-sensor mean is better. This extra baseline was not used for parameter selection. No sustained false recovery reports were produced by the raw sensor-RMS proxy in the undamped held-out conditions.</p><svg height="331.2pt" version="1.1" viewbox="0 0 792 331.2" width="792pt" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<metadata>
+<rdf:rdf xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<cc:work>
+<dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"></dc:type>
+<dc:date>2026-12-07T17:32:12.453971</dc:date>
+<dc:format>image/svg+xml</dc:format>
+<dc:creator>
+<cc:agent>
+<dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+</cc:agent>
+</dc:creator>
+</cc:work>
+</rdf:rdf>
+</metadata>
+<defs>
+<style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+</defs>
+<g id="figure_1">
+<g id="patch_1">
+<path d="M 0 331.2 
 L 792 331.2 
 L 792 0 
 L 0 0 
 z
-" style="fill: #06100d"/>
-  </g>
-  <g id="axes_1">
-   <g id="patch_2">
-    <path d="M 50.496178 310.553822 
+" style="fill: #06100d"></path>
+</g>
+<g id="axes_1">
+<g id="patch_2">
+<path d="M 50.496178 310.553822 
 L 788.99976 310.553822 
 L 788.99976 31.030177 
 L 50.496178 31.030177 
 z
-" style="fill: #0b1c16"/>
-   </g>
-   <g id="matplotlib.axis_1">
-    <g id="xtick_1">
-     <g id="line2d_1">
-      <defs>
-       <path id="m80ae9cce75" d="M 0 0 
+" style="fill: #0b1c16"></path>
+</g>
+<g id="matplotlib.axis_1">
+<g id="xtick_1">
+<g id="line2d_1">
+<defs>
+<path d="M 0 0 
 L 0 3.5 
-" style="stroke: #bdd0c2; stroke-width: 0.8"/>
-      </defs>
-      <g>
-       <use xlink:href="#m80ae9cce75" x="127.84932" y="310.553822" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.8"/>
-      </g>
-     </g>
-     <g id="text_1">
-      <text style="fill: #bdd0c2; font: 11px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="127.84932" y="325.912104" transform="rotate(-0 127.84932 325.912104)">Gaussian .55</text>
-     </g>
-    </g>
-    <g id="xtick_2">
-     <g id="line2d_2">
-      <g>
-       <use xlink:href="#m80ae9cce75" x="244.608779" y="310.553822" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.8"/>
-      </g>
-     </g>
-     <g id="text_2">
-      <text style="fill: #bdd0c2; font: 11px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="244.608779" y="325.912104" transform="rotate(-0 244.608779 325.912104)">Gaussian .80</text>
-     </g>
-    </g>
-    <g id="xtick_3">
-     <g id="line2d_3">
-      <g>
-       <use xlink:href="#m80ae9cce75" x="361.368239" y="310.553822" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.8"/>
-      </g>
-     </g>
-     <g id="text_3">
-      <text style="fill: #bdd0c2; font: 11px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="361.368239" y="325.912104" transform="rotate(-0 361.368239 325.912104)">Shifted</text>
-     </g>
-    </g>
-    <g id="xtick_4">
-     <g id="line2d_4">
-      <g>
-       <use xlink:href="#m80ae9cce75" x="478.127699" y="310.553822" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.8"/>
-      </g>
-     </g>
-     <g id="text_4">
-      <text style="fill: #bdd0c2; font: 11px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="478.127699" y="325.912104" transform="rotate(-0 478.127699 325.912104)">Double</text>
-     </g>
-    </g>
-    <g id="xtick_5">
-     <g id="line2d_5">
-      <g>
-       <use xlink:href="#m80ae9cce75" x="594.887158" y="310.553822" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.8"/>
-      </g>
-     </g>
-     <g id="text_5">
-      <text style="fill: #bdd0c2; font: 11px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="594.887158" y="325.912104" transform="rotate(-0 594.887158 325.912104)">Dipole</text>
-     </g>
-    </g>
-    <g id="xtick_6">
-     <g id="line2d_6">
-      <g>
-       <use xlink:href="#m80ae9cce75" x="711.646618" y="310.553822" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.8"/>
-      </g>
-     </g>
-     <g id="text_6">
-      <text style="fill: #bdd0c2; font: 11px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="711.646618" y="325.912104" transform="rotate(-0 711.646618 325.912104)">Oscillatory</text>
-     </g>
-    </g>
-   </g>
-   <g id="matplotlib.axis_2">
-    <g id="ytick_1">
-     <g id="line2d_7">
-      <path d="M 50.496178 239.072511 
+" id="m80ae9cce75" style="stroke: #bdd0c2; stroke-width: 0.8"></path>
+</defs>
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.8" x="127.84932" xlink:href="#m80ae9cce75" y="310.553822"></use>
+</g>
+</g>
+<g id="text_1">
+<text style="fill: #bdd0c2; font: 11px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" transform="rotate(-0 127.84932 325.912104)" x="127.84932" y="325.912104">Gaussian .55</text>
+</g>
+</g>
+<g id="xtick_2">
+<g id="line2d_2">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.8" x="244.608779" xlink:href="#m80ae9cce75" y="310.553822"></use>
+</g>
+</g>
+<g id="text_2">
+<text style="fill: #bdd0c2; font: 11px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" transform="rotate(-0 244.608779 325.912104)" x="244.608779" y="325.912104">Gaussian .80</text>
+</g>
+</g>
+<g id="xtick_3">
+<g id="line2d_3">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.8" x="361.368239" xlink:href="#m80ae9cce75" y="310.553822"></use>
+</g>
+</g>
+<g id="text_3">
+<text style="fill: #bdd0c2; font: 11px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" transform="rotate(-0 361.368239 325.912104)" x="361.368239" y="325.912104">Shifted</text>
+</g>
+</g>
+<g id="xtick_4">
+<g id="line2d_4">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.8" x="478.127699" xlink:href="#m80ae9cce75" y="310.553822"></use>
+</g>
+</g>
+<g id="text_4">
+<text style="fill: #bdd0c2; font: 11px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" transform="rotate(-0 478.127699 325.912104)" x="478.127699" y="325.912104">Double</text>
+</g>
+</g>
+<g id="xtick_5">
+<g id="line2d_5">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.8" x="594.887158" xlink:href="#m80ae9cce75" y="310.553822"></use>
+</g>
+</g>
+<g id="text_5">
+<text style="fill: #bdd0c2; font: 11px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" transform="rotate(-0 594.887158 325.912104)" x="594.887158" y="325.912104">Dipole</text>
+</g>
+</g>
+<g id="xtick_6">
+<g id="line2d_6">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.8" x="711.646618" xlink:href="#m80ae9cce75" y="310.553822"></use>
+</g>
+</g>
+<g id="text_6">
+<text style="fill: #bdd0c2; font: 11px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" transform="rotate(-0 711.646618 325.912104)" x="711.646618" y="325.912104">Oscillatory</text>
+</g>
+</g>
+</g>
+<g id="matplotlib.axis_2">
+<g id="ytick_1">
+<g id="line2d_7">
+<path clip-path="url(#p9cea1fcd4a)" d="M 50.496178 239.072511 
 L 788.99976 239.072511 
-" clip-path="url(#p9cea1fcd4a)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
-     </g>
-     <g id="line2d_8">
-      <defs>
-       <path id="m0771f48d0d" d="M 0 0 
+" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"></path>
+</g>
+<g id="line2d_8">
+<defs>
+<path d="M 0 0 
 L -3.5 0 
-" style="stroke: #bdd0c2; stroke-width: 0.8"/>
-      </defs>
-      <g>
-       <use xlink:href="#m0771f48d0d" x="50.496178" y="239.072511" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.8"/>
-      </g>
-     </g>
-     <g id="text_7">
-      <!-- $\mathdefault{10^{-1}}$ -->
-      <g style="fill: #bdd0c2" transform="translate(17.646178 243.251652)">
-       <text>
-        <tspan style="font: 11px 'DejaVu Sans'" x="0 6.998535" y="-0.17812500000000142">10</tspan>
-        <tspan style="font: 7.7px 'DejaVu Sans'" x="14.102344 20.554102" y="-4.389062500000001">−1</tspan>
-       </text>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_2">
-     <g id="line2d_9">
-      <path d="M 50.496178 152.313738 
+" id="m0771f48d0d" style="stroke: #bdd0c2; stroke-width: 0.8"></path>
+</defs>
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.8" x="50.496178" xlink:href="#m0771f48d0d" y="239.072511"></use>
+</g>
+</g>
+<g id="text_7">
+<!-- $\mathdefault{10^{-1}}$ -->
+<g style="fill: #bdd0c2" transform="translate(17.646178 243.251652)">
+<text>
+<tspan style="font: 11px 'DejaVu Sans'" x="0 6.998535" y="-0.17812500000000142">10</tspan>
+<tspan style="font: 7.7px 'DejaVu Sans'" x="14.102344 20.554102" y="-4.389062500000001">−1</tspan>
+</text>
+</g>
+</g>
+</g>
+<g id="ytick_2">
+<g id="line2d_9">
+<path clip-path="url(#p9cea1fcd4a)" d="M 50.496178 152.313738 
 L 788.99976 152.313738 
-" clip-path="url(#p9cea1fcd4a)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
-     </g>
-     <g id="line2d_10">
-      <g>
-       <use xlink:href="#m0771f48d0d" x="50.496178" y="152.313738" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.8"/>
-      </g>
-     </g>
-     <g id="text_8">
-      <!-- $\mathdefault{10^{0}}$ -->
-      <g style="fill: #bdd0c2" transform="translate(24.136178 156.492878)">
-       <text>
-        <tspan style="font: 11px 'DejaVu Sans'" x="0 6.998535" y="-0.06875000000000142">10</tspan>
-        <tspan style="font: 7.7px 'DejaVu Sans'" x="14.102344" y="-4.279687500000001">0</tspan>
-       </text>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_3">
-     <g id="line2d_11">
-      <path d="M 50.496178 65.554964 
+" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"></path>
+</g>
+<g id="line2d_10">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.8" x="50.496178" xlink:href="#m0771f48d0d" y="152.313738"></use>
+</g>
+</g>
+<g id="text_8">
+<!-- $\mathdefault{10^{0}}$ -->
+<g style="fill: #bdd0c2" transform="translate(24.136178 156.492878)">
+<text>
+<tspan style="font: 11px 'DejaVu Sans'" x="0 6.998535" y="-0.06875000000000142">10</tspan>
+<tspan style="font: 7.7px 'DejaVu Sans'" x="14.102344" y="-4.279687500000001">0</tspan>
+</text>
+</g>
+</g>
+</g>
+<g id="ytick_3">
+<g id="line2d_11">
+<path clip-path="url(#p9cea1fcd4a)" d="M 50.496178 65.554964 
 L 788.99976 65.554964 
-" clip-path="url(#p9cea1fcd4a)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
-     </g>
-     <g id="line2d_12">
-      <g>
-       <use xlink:href="#m0771f48d0d" x="50.496178" y="65.554964" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.8"/>
-      </g>
-     </g>
-     <g id="text_9">
-      <!-- $\mathdefault{10^{1}}$ -->
-      <g style="fill: #bdd0c2" transform="translate(24.136178 69.734105)">
-       <text>
-        <tspan style="font: 11px 'DejaVu Sans'" x="0 6.998535" y="-0.17812500000000142">10</tspan>
-        <tspan style="font: 7.7px 'DejaVu Sans'" x="14.102344" y="-4.389062500000001">1</tspan>
-       </text>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_4">
-     <g id="line2d_13">
-      <defs>
-       <path id="m561a39ebed" d="M 0 0 
+" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"></path>
+</g>
+<g id="line2d_12">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.8" x="50.496178" xlink:href="#m0771f48d0d" y="65.554964"></use>
+</g>
+</g>
+<g id="text_9">
+<!-- $\mathdefault{10^{1}}$ -->
+<g style="fill: #bdd0c2" transform="translate(24.136178 69.734105)">
+<text>
+<tspan style="font: 11px 'DejaVu Sans'" x="0 6.998535" y="-0.17812500000000142">10</tspan>
+<tspan style="font: 7.7px 'DejaVu Sans'" x="14.102344" y="-4.389062500000001">1</tspan>
+</text>
+</g>
+</g>
+</g>
+<g id="ytick_4">
+<g id="line2d_13">
+<defs>
+<path d="M 0 0 
 L -2 0 
-" style="stroke: #bdd0c2; stroke-width: 0.6"/>
-      </defs>
-      <g>
-       <use xlink:href="#m561a39ebed" x="50.496178" y="299.714291" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6"/>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_5">
-     <g id="line2d_14">
-      <g>
-       <use xlink:href="#m561a39ebed" x="50.496178" y="284.436829" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6"/>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_6">
-     <g id="line2d_15">
-      <g>
-       <use xlink:href="#m561a39ebed" x="50.496178" y="273.597298" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6"/>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_7">
-     <g id="line2d_16">
-      <g>
-       <use xlink:href="#m561a39ebed" x="50.496178" y="265.189504" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6"/>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_8">
-     <g id="line2d_17">
-      <g>
-       <use xlink:href="#m561a39ebed" x="50.496178" y="258.319836" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6"/>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_9">
-     <g id="line2d_18">
-      <g>
-       <use xlink:href="#m561a39ebed" x="50.496178" y="252.511615" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6"/>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_10">
-     <g id="line2d_19">
-      <g>
-       <use xlink:href="#m561a39ebed" x="50.496178" y="247.480305" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6"/>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_11">
-     <g id="line2d_20">
-      <g>
-       <use xlink:href="#m561a39ebed" x="50.496178" y="243.042375" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6"/>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_12">
-     <g id="line2d_21">
-      <g>
-       <use xlink:href="#m561a39ebed" x="50.496178" y="212.955518" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6"/>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_13">
-     <g id="line2d_22">
-      <g>
-       <use xlink:href="#m561a39ebed" x="50.496178" y="197.678056" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6"/>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_14">
-     <g id="line2d_23">
-      <g>
-       <use xlink:href="#m561a39ebed" x="50.496178" y="186.838525" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6"/>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_15">
-     <g id="line2d_24">
-      <g>
-       <use xlink:href="#m561a39ebed" x="50.496178" y="178.430731" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6"/>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_16">
-     <g id="line2d_25">
-      <g>
-       <use xlink:href="#m561a39ebed" x="50.496178" y="171.561063" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6"/>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_17">
-     <g id="line2d_26">
-      <g>
-       <use xlink:href="#m561a39ebed" x="50.496178" y="165.752842" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6"/>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_18">
-     <g id="line2d_27">
-      <g>
-       <use xlink:href="#m561a39ebed" x="50.496178" y="160.721532" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6"/>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_19">
-     <g id="line2d_28">
-      <g>
-       <use xlink:href="#m561a39ebed" x="50.496178" y="156.283601" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6"/>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_20">
-     <g id="line2d_29">
-      <g>
-       <use xlink:href="#m561a39ebed" x="50.496178" y="126.196745" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6"/>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_21">
-     <g id="line2d_30">
-      <g>
-       <use xlink:href="#m561a39ebed" x="50.496178" y="110.919283" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6"/>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_22">
-     <g id="line2d_31">
-      <g>
-       <use xlink:href="#m561a39ebed" x="50.496178" y="100.079751" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6"/>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_23">
-     <g id="line2d_32">
-      <g>
-       <use xlink:href="#m561a39ebed" x="50.496178" y="91.671958" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6"/>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_24">
-     <g id="line2d_33">
-      <g>
-       <use xlink:href="#m561a39ebed" x="50.496178" y="84.80229" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6"/>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_25">
-     <g id="line2d_34">
-      <g>
-       <use xlink:href="#m561a39ebed" x="50.496178" y="78.994068" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6"/>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_26">
-     <g id="line2d_35">
-      <g>
-       <use xlink:href="#m561a39ebed" x="50.496178" y="73.962758" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6"/>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_27">
-     <g id="line2d_36">
-      <g>
-       <use xlink:href="#m561a39ebed" x="50.496178" y="69.524828" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6"/>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_28">
-     <g id="line2d_37">
-      <g>
-       <use xlink:href="#m561a39ebed" x="50.496178" y="39.437971" style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6"/>
-      </g>
-     </g>
-    </g>
-    <g id="text_10">
-     <text style="fill: #bdd0c2; font: 11px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="11.358521" y="170.792" transform="rotate(-90 11.358521 170.792)">Mean normalized state-trajectory error</text>
-    </g>
-   </g>
-   <g id="patch_3">
-    <path d="M 84.064522 86911.086952 
+" id="m561a39ebed" style="stroke: #bdd0c2; stroke-width: 0.6"></path>
+</defs>
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6" x="50.496178" xlink:href="#m561a39ebed" y="299.714291"></use>
+</g>
+</g>
+</g>
+<g id="ytick_5">
+<g id="line2d_14">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6" x="50.496178" xlink:href="#m561a39ebed" y="284.436829"></use>
+</g>
+</g>
+</g>
+<g id="ytick_6">
+<g id="line2d_15">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6" x="50.496178" xlink:href="#m561a39ebed" y="273.597298"></use>
+</g>
+</g>
+</g>
+<g id="ytick_7">
+<g id="line2d_16">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6" x="50.496178" xlink:href="#m561a39ebed" y="265.189504"></use>
+</g>
+</g>
+</g>
+<g id="ytick_8">
+<g id="line2d_17">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6" x="50.496178" xlink:href="#m561a39ebed" y="258.319836"></use>
+</g>
+</g>
+</g>
+<g id="ytick_9">
+<g id="line2d_18">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6" x="50.496178" xlink:href="#m561a39ebed" y="252.511615"></use>
+</g>
+</g>
+</g>
+<g id="ytick_10">
+<g id="line2d_19">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6" x="50.496178" xlink:href="#m561a39ebed" y="247.480305"></use>
+</g>
+</g>
+</g>
+<g id="ytick_11">
+<g id="line2d_20">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6" x="50.496178" xlink:href="#m561a39ebed" y="243.042375"></use>
+</g>
+</g>
+</g>
+<g id="ytick_12">
+<g id="line2d_21">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6" x="50.496178" xlink:href="#m561a39ebed" y="212.955518"></use>
+</g>
+</g>
+</g>
+<g id="ytick_13">
+<g id="line2d_22">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6" x="50.496178" xlink:href="#m561a39ebed" y="197.678056"></use>
+</g>
+</g>
+</g>
+<g id="ytick_14">
+<g id="line2d_23">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6" x="50.496178" xlink:href="#m561a39ebed" y="186.838525"></use>
+</g>
+</g>
+</g>
+<g id="ytick_15">
+<g id="line2d_24">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6" x="50.496178" xlink:href="#m561a39ebed" y="178.430731"></use>
+</g>
+</g>
+</g>
+<g id="ytick_16">
+<g id="line2d_25">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6" x="50.496178" xlink:href="#m561a39ebed" y="171.561063"></use>
+</g>
+</g>
+</g>
+<g id="ytick_17">
+<g id="line2d_26">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6" x="50.496178" xlink:href="#m561a39ebed" y="165.752842"></use>
+</g>
+</g>
+</g>
+<g id="ytick_18">
+<g id="line2d_27">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6" x="50.496178" xlink:href="#m561a39ebed" y="160.721532"></use>
+</g>
+</g>
+</g>
+<g id="ytick_19">
+<g id="line2d_28">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6" x="50.496178" xlink:href="#m561a39ebed" y="156.283601"></use>
+</g>
+</g>
+</g>
+<g id="ytick_20">
+<g id="line2d_29">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6" x="50.496178" xlink:href="#m561a39ebed" y="126.196745"></use>
+</g>
+</g>
+</g>
+<g id="ytick_21">
+<g id="line2d_30">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6" x="50.496178" xlink:href="#m561a39ebed" y="110.919283"></use>
+</g>
+</g>
+</g>
+<g id="ytick_22">
+<g id="line2d_31">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6" x="50.496178" xlink:href="#m561a39ebed" y="100.079751"></use>
+</g>
+</g>
+</g>
+<g id="ytick_23">
+<g id="line2d_32">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6" x="50.496178" xlink:href="#m561a39ebed" y="91.671958"></use>
+</g>
+</g>
+</g>
+<g id="ytick_24">
+<g id="line2d_33">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6" x="50.496178" xlink:href="#m561a39ebed" y="84.80229"></use>
+</g>
+</g>
+</g>
+<g id="ytick_25">
+<g id="line2d_34">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6" x="50.496178" xlink:href="#m561a39ebed" y="78.994068"></use>
+</g>
+</g>
+</g>
+<g id="ytick_26">
+<g id="line2d_35">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6" x="50.496178" xlink:href="#m561a39ebed" y="73.962758"></use>
+</g>
+</g>
+</g>
+<g id="ytick_27">
+<g id="line2d_36">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6" x="50.496178" xlink:href="#m561a39ebed" y="69.524828"></use>
+</g>
+</g>
+</g>
+<g id="ytick_28">
+<g id="line2d_37">
+<g>
+<use style="fill: #bdd0c2; stroke: #bdd0c2; stroke-width: 0.6" x="50.496178" xlink:href="#m561a39ebed" y="39.437971"></use>
+</g>
+</g>
+</g>
+<g id="text_10">
+<text style="fill: #bdd0c2; font: 11px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" transform="rotate(-90 11.358521 170.792)" x="11.358521" y="170.792">Mean normalized state-trajectory error</text>
+</g>
+</g>
+<g id="patch_3">
+<path clip-path="url(#p9cea1fcd4a)" d="M 84.064522 86911.086952 
 L 105.081225 86911.086952 
 L 105.081225 256.106307 
 L 84.064522 256.106307 
 z
-" clip-path="url(#p9cea1fcd4a)" style="fill: #73edaa"/>
-   </g>
-   <g id="patch_4">
-    <path d="M 200.823982 86911.086952 
+" style="fill: #73edaa"></path>
+</g>
+<g id="patch_4">
+<path clip-path="url(#p9cea1fcd4a)" d="M 200.823982 86911.086952 
 L 221.840685 86911.086952 
 L 221.840685 239.256726 
 L 200.823982 239.256726 
 z
-" clip-path="url(#p9cea1fcd4a)" style="fill: #73edaa"/>
-   </g>
-   <g id="patch_5">
-    <path d="M 317.583442 86911.086952 
+" style="fill: #73edaa"></path>
+</g>
+<g id="patch_5">
+<path clip-path="url(#p9cea1fcd4a)" d="M 317.583442 86911.086952 
 L 338.600144 86911.086952 
 L 338.600144 246.524928 
 L 317.583442 246.524928 
 z
-" clip-path="url(#p9cea1fcd4a)" style="fill: #73edaa"/>
-   </g>
-   <g id="patch_6">
-    <path d="M 434.342901 86911.086952 
+" style="fill: #73edaa"></path>
+</g>
+<g id="patch_6">
+<path clip-path="url(#p9cea1fcd4a)" d="M 434.342901 86911.086952 
 L 455.359604 86911.086952 
 L 455.359604 232.72676 
 L 434.342901 232.72676 
 z
-" clip-path="url(#p9cea1fcd4a)" style="fill: #73edaa"/>
-   </g>
-   <g id="patch_7">
-    <path d="M 551.102361 86911.086952 
+" style="fill: #73edaa"></path>
+</g>
+<g id="patch_7">
+<path clip-path="url(#p9cea1fcd4a)" d="M 551.102361 86911.086952 
 L 572.119064 86911.086952 
 L 572.119064 248.934229 
 L 551.102361 248.934229 
 z
-" clip-path="url(#p9cea1fcd4a)" style="fill: #73edaa"/>
-   </g>
-   <g id="patch_8">
-    <path d="M 667.861821 86911.086952 
+" style="fill: #73edaa"></path>
+</g>
+<g id="patch_8">
+<path clip-path="url(#p9cea1fcd4a)" d="M 667.861821 86911.086952 
 L 688.878523 86911.086952 
 L 688.878523 291.703627 
 L 667.861821 291.703627 
 z
-" clip-path="url(#p9cea1fcd4a)" style="fill: #73edaa"/>
-   </g>
-   <g id="patch_9">
-    <path d="M 106.248819 86911.086952 
+" style="fill: #73edaa"></path>
+</g>
+<g id="patch_9">
+<path clip-path="url(#p9cea1fcd4a)" d="M 106.248819 86911.086952 
 L 127.265522 86911.086952 
 L 127.265522 251.51221 
 L 106.248819 251.51221 
 z
-" clip-path="url(#p9cea1fcd4a)" style="fill: #a5b8ad"/>
-   </g>
-   <g id="patch_10">
-    <path d="M 223.008279 86911.086952 
+" style="fill: #a5b8ad"></path>
+</g>
+<g id="patch_10">
+<path clip-path="url(#p9cea1fcd4a)" d="M 223.008279 86911.086952 
 L 244.024982 86911.086952 
 L 244.024982 239.255501 
 L 223.008279 239.255501 
 z
-" clip-path="url(#p9cea1fcd4a)" style="fill: #a5b8ad"/>
-   </g>
-   <g id="patch_11">
-    <path d="M 339.767739 86911.086952 
+" style="fill: #a5b8ad"></path>
+</g>
+<g id="patch_11">
+<path clip-path="url(#p9cea1fcd4a)" d="M 339.767739 86911.086952 
 L 360.784442 86911.086952 
 L 360.784442 244.603293 
 L 339.767739 244.603293 
 z
-" clip-path="url(#p9cea1fcd4a)" style="fill: #a5b8ad"/>
-   </g>
-   <g id="patch_12">
-    <path d="M 456.527199 86911.086952 
+" style="fill: #a5b8ad"></path>
+</g>
+<g id="patch_12">
+<path clip-path="url(#p9cea1fcd4a)" d="M 456.527199 86911.086952 
 L 477.543901 86911.086952 
 L 477.543901 231.006774 
 L 456.527199 231.006774 
 z
-" clip-path="url(#p9cea1fcd4a)" style="fill: #a5b8ad"/>
-   </g>
-   <g id="patch_13">
-    <path d="M 573.286658 86911.086952 
+" style="fill: #a5b8ad"></path>
+</g>
+<g id="patch_13">
+<path clip-path="url(#p9cea1fcd4a)" d="M 573.286658 86911.086952 
 L 594.303361 86911.086952 
 L 594.303361 247.645077 
 L 573.286658 247.645077 
 z
-" clip-path="url(#p9cea1fcd4a)" style="fill: #a5b8ad"/>
-   </g>
-   <g id="patch_14">
-    <path d="M 690.046118 86911.086952 
+" style="fill: #a5b8ad"></path>
+</g>
+<g id="patch_14">
+<path clip-path="url(#p9cea1fcd4a)" d="M 690.046118 86911.086952 
 L 711.062821 86911.086952 
 L 711.062821 154.280303 
 L 690.046118 154.280303 
 z
-" clip-path="url(#p9cea1fcd4a)" style="fill: #a5b8ad"/>
-   </g>
-   <g id="patch_15">
-    <path d="M 128.433117 86911.086952 
+" style="fill: #a5b8ad"></path>
+</g>
+<g id="patch_15">
+<path clip-path="url(#p9cea1fcd4a)" d="M 128.433117 86911.086952 
 L 149.44982 86911.086952 
 L 149.44982 168.294062 
 L 128.433117 168.294062 
 z
-" clip-path="url(#p9cea1fcd4a)" style="fill: #edca85"/>
-   </g>
-   <g id="patch_16">
-    <path d="M 245.192577 86911.086952 
+" style="fill: #edca85"></path>
+</g>
+<g id="patch_16">
+<path clip-path="url(#p9cea1fcd4a)" d="M 245.192577 86911.086952 
 L 266.209279 86911.086952 
 L 266.209279 169.680409 
 L 245.192577 169.680409 
 z
-" clip-path="url(#p9cea1fcd4a)" style="fill: #edca85"/>
-   </g>
-   <g id="patch_17">
-    <path d="M 361.952036 86911.086952 
+" style="fill: #edca85"></path>
+</g>
+<g id="patch_17">
+<path clip-path="url(#p9cea1fcd4a)" d="M 361.952036 86911.086952 
 L 382.968739 86911.086952 
 L 382.968739 167.723983 
 L 361.952036 167.723983 
 z
-" clip-path="url(#p9cea1fcd4a)" style="fill: #edca85"/>
-   </g>
-   <g id="patch_18">
-    <path d="M 478.711496 86911.086952 
+" style="fill: #edca85"></path>
+</g>
+<g id="patch_18">
+<path clip-path="url(#p9cea1fcd4a)" d="M 478.711496 86911.086952 
 L 499.728199 86911.086952 
 L 499.728199 171.626362 
 L 478.711496 171.626362 
 z
-" clip-path="url(#p9cea1fcd4a)" style="fill: #edca85"/>
-   </g>
-   <g id="patch_19">
-    <path d="M 595.470956 86911.086952 
+" style="fill: #edca85"></path>
+</g>
+<g id="patch_19">
+<path clip-path="url(#p9cea1fcd4a)" d="M 595.470956 86911.086952 
 L 616.487658 86911.086952 
 L 616.487658 168.803733 
 L 595.470956 168.803733 
 z
-" clip-path="url(#p9cea1fcd4a)" style="fill: #edca85"/>
-   </g>
-   <g id="patch_20">
-    <path d="M 712.230415 86911.086952 
+" style="fill: #edca85"></path>
+</g>
+<g id="patch_20">
+<path clip-path="url(#p9cea1fcd4a)" d="M 712.230415 86911.086952 
 L 733.247118 86911.086952 
 L 733.247118 53.037649 
 L 712.230415 53.037649 
 z
-" clip-path="url(#p9cea1fcd4a)" style="fill: #edca85"/>
-   </g>
-   <g id="patch_21">
-    <path d="M 150.617414 86911.086952 
+" style="fill: #edca85"></path>
+</g>
+<g id="patch_21">
+<path clip-path="url(#p9cea1fcd4a)" d="M 150.617414 86911.086952 
 L 171.634117 86911.086952 
 L 171.634117 204.249479 
 L 150.617414 204.249479 
 z
-" clip-path="url(#p9cea1fcd4a)" style="fill: #8ebeff"/>
-   </g>
-   <g id="patch_22">
-    <path d="M 267.376874 86911.086952 
+" style="fill: #8ebeff"></path>
+</g>
+<g id="patch_22">
+<path clip-path="url(#p9cea1fcd4a)" d="M 267.376874 86911.086952 
 L 288.393577 86911.086952 
 L 288.393577 218.224735 
 L 267.376874 218.224735 
 z
-" clip-path="url(#p9cea1fcd4a)" style="fill: #8ebeff"/>
-   </g>
-   <g id="patch_23">
-    <path d="M 384.136334 86911.086952 
+" style="fill: #8ebeff"></path>
+</g>
+<g id="patch_23">
+<path clip-path="url(#p9cea1fcd4a)" d="M 384.136334 86911.086952 
 L 405.153036 86911.086952 
 L 405.153036 219.5423 
 L 384.136334 219.5423 
 z
-" clip-path="url(#p9cea1fcd4a)" style="fill: #8ebeff"/>
-   </g>
-   <g id="patch_24">
-    <path d="M 500.895793 86911.086952 
+" style="fill: #8ebeff"></path>
+</g>
+<g id="patch_24">
+<path clip-path="url(#p9cea1fcd4a)" d="M 500.895793 86911.086952 
 L 521.912496 86911.086952 
 L 521.912496 209.402557 
 L 500.895793 209.402557 
 z
-" clip-path="url(#p9cea1fcd4a)" style="fill: #8ebeff"/>
-   </g>
-   <g id="patch_25">
-    <path d="M 617.655253 86911.086952 
+" style="fill: #8ebeff"></path>
+</g>
+<g id="patch_25">
+<path clip-path="url(#p9cea1fcd4a)" d="M 617.655253 86911.086952 
 L 638.671956 86911.086952 
 L 638.671956 217.109012 
 L 617.655253 217.109012 
 z
-" clip-path="url(#p9cea1fcd4a)" style="fill: #8ebeff"/>
-   </g>
-   <g id="patch_26">
-    <path d="M 734.414713 86911.086952 
+" style="fill: #8ebeff"></path>
+</g>
+<g id="patch_26">
+<path clip-path="url(#p9cea1fcd4a)" d="M 734.414713 86911.086952 
 L 755.431415 86911.086952 
 L 755.431415 114.07204 
 L 734.414713 114.07204 
 z
-" clip-path="url(#p9cea1fcd4a)" style="fill: #8ebeff"/>
-   </g>
-   <g id="patch_27">
-    <path d="M 50.496178 310.553823 
+" style="fill: #8ebeff"></path>
+</g>
+<g id="patch_27">
+<path d="M 50.496178 310.553823 
 L 50.496178 31.030178 
-" style="fill: none; stroke: #335840; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
-   </g>
-   <g id="patch_28">
-    <path d="M 788.99976 310.553823 
+" style="fill: none; stroke: #335840; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"></path>
+</g>
+<g id="patch_28">
+<path d="M 788.99976 310.553823 
 L 788.99976 31.030178 
-" style="fill: none; stroke: #335840; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
-   </g>
-   <g id="patch_29">
-    <path d="M 50.496178 310.553822 
+" style="fill: none; stroke: #335840; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"></path>
+</g>
+<g id="patch_29">
+<path d="M 50.496178 310.553822 
 L 788.99976 310.553822 
-" style="fill: none; stroke: #335840; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
-   </g>
-   <g id="patch_30">
-    <path d="M 50.496178 31.030177 
+" style="fill: none; stroke: #335840; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"></path>
+</g>
+<g id="patch_30">
+<path d="M 50.496178 31.030177 
 L 788.99976 31.030177 
-" style="fill: none; stroke: #335840; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
-   </g>
-   <g id="text_11">
-    <text style="fill: #e0eee6; font: 13.2px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="50.496178" y="13.030177" transform="rotate(-0 50.496178 13.030177)">Held-out prediction by profile · 801 nodes · 8 cases per profile</text>
-   </g>
-   <g id="legend_1">
-    <g id="patch_31">
-     <path d="M 58.596178 45.968771 
+" style="fill: none; stroke: #335840; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"></path>
+</g>
+<g id="text_11">
+<text style="fill: #e0eee6; font: 13.2px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" transform="rotate(-0 50.496178 13.030177)" x="50.496178" y="13.030177">Held-out prediction by profile · 801 nodes · 8 cases per profile</text>
+</g>
+<g id="legend_1">
+<g id="patch_31">
+<path d="M 58.596178 45.968771 
 L 76.596178 45.968771 
 L 76.596178 39.668771 
 L 58.596178 39.668771 
 z
-" style="fill: #73edaa"/>
-    </g>
-    <g id="text_12">
-     <text style="fill: #e0eee6; font: 9px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="83.796177" y="45.968771" transform="rotate(-0 83.796177 45.968771)">Full state</text>
-    </g>
-    <g id="patch_32">
-     <path d="M 142.840396 45.968771 
+" style="fill: #73edaa"></path>
+</g>
+<g id="text_12">
+<text style="fill: #e0eee6; font: 9px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" transform="rotate(-0 83.796177 45.968771)" x="83.796177" y="45.968771">Full state</text>
+</g>
+<g id="patch_32">
+<path d="M 142.840396 45.968771 
 L 160.840396 45.968771 
 L 160.840396 39.668771 
 L 142.840396 39.668771 
 z
-" style="fill: #a5b8ad"/>
-    </g>
-    <g id="text_13">
-     <text style="fill: #e0eee6; font: 9px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="168.040396" y="45.968771" transform="rotate(-0 168.040396 45.968771)">Full state / 16 modes</text>
-    </g>
-    <g id="patch_33">
-     <path d="M 280.363209 45.968771 
+" style="fill: #a5b8ad"></path>
+</g>
+<g id="text_13">
+<text style="fill: #e0eee6; font: 9px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" transform="rotate(-0 168.040396 45.968771)" x="168.040396" y="45.968771">Full state / 16 modes</text>
+</g>
+<g id="patch_33">
+<path d="M 280.363209 45.968771 
 L 298.363209 45.968771 
 L 298.363209 39.668771 
 L 280.363209 39.668771 
 z
-" style="fill: #edca85"/>
-    </g>
-    <g id="text_14">
-     <text style="fill: #e0eee6; font: 9px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="305.563209" y="45.968771" transform="rotate(-0 305.563209 45.968771)">3 sensors</text>
-    </g>
-    <g id="patch_34">
-     <path d="M 366.663365 45.968771 
+" style="fill: #edca85"></path>
+</g>
+<g id="text_14">
+<text style="fill: #e0eee6; font: 9px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" transform="rotate(-0 305.563209 45.968771)" x="305.563209" y="45.968771">3 sensors</text>
+</g>
+<g id="patch_34">
+<path d="M 366.663365 45.968771 
 L 384.663365 45.968771 
 L 384.663365 39.668771 
 L 366.663365 39.668771 
 z
-" style="fill: #8ebeff"/>
-    </g>
-    <g id="text_15">
-     <text style="fill: #e0eee6; font: 9px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="391.863365" y="45.968771" transform="rotate(-0 391.863365 45.968771)">7 sensors</text>
-    </g>
-   </g>
-  </g>
- </g>
- <defs>
-  <clipPath id="p9cea1fcd4a">
-   <rect x="50.496178" y="31.030177" width="738.503582" height="279.523645"/>
-  </clipPath>
- </defs>
+" style="fill: #8ebeff"></path>
+</g>
+<g id="text_15">
+<text style="fill: #e0eee6; font: 9px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" transform="rotate(-0 391.863365 45.968771)" x="391.863365" y="45.968771">7 sensors</text>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clippath id="p9cea1fcd4a">
+<rect height="279.523645" width="738.503582" x="50.496178" y="31.030177"></rect>
+</clippath>
+</defs>
 </svg>
 <div id="en-profiles"><div class="tablewrap"><table><thead><tr><th>Profile</th><th>Full state</th><th>Full / 16 modes</th><th>3 sensors</th><th>7 sensors</th></tr></thead><tbody><tr><td>Gaussian .55</td><td>0.064</td><td>0.072</td><td>0.654</td><td>0.252</td></tr><tr><td>Gaussian .80</td><td>0.100</td><td>0.100</td><td>0.631</td><td>0.174</td></tr><tr><td>Shifted</td><td>0.082</td><td>0.086</td><td>0.664</td><td>0.168</td></tr><tr><td>Double</td><td>0.118</td><td>0.124</td><td>0.599</td><td>0.220</td></tr><tr><td>Dipole</td><td>0.077</td><td>0.080</td><td>0.646</td><td>0.179</td></tr><tr><td>Oscillatory</td><td>0.025</td><td>0.949</td><td>13.940</td><td>2.759</td></tr></tbody></table></div></div><p>The maximum sampled relative energy-diagnostic drift on the finest grid is 0.03284%. This is a continuum-energy quadrature diagnostic, not an exactly conserved discrete Hamiltonian. Recovery classifications agree across all grids. Mean forecast errors change by less than 0.07% between 801 and 1601 nodes.</p><p class="citations">Observation versus reconstruction: <a href="#ref-S4">S4</a>, <a href="#ref-S7">S7</a>. <a href="#ref-D4">D4 · Run 43</a> is related archival context, not the source of the new numbers reported here.</p></section>
 <section id="explore"><div class="eyebrow">Computed data · 801 nodes</div><h2>Inspect a held-out perturbation</h2><div class="controls"><label>Profile<select aria-label="Profile" id="profile"><option value="g55">Gaussian · width 0.55</option><option value="g80">Gaussian · width 0.80</option><option value="shift">Shifted · centre 5</option><option value="double">Double</option><option value="dipole">Dipole</option><option value="ripple">Oscillatory</option></select></label><label>Amplitude<select aria-label="Amplitude" id="amplitude"><option value="0.05">+0,05</option><option value="0.1">+0,10</option><option value="-0.05">−0,05</option><option value="-0.1">−0,10</option></select></label><label>Initial channel<select aria-label="Initial channel" id="channel"><option value="displacement">Field displacement</option><option value="velocity">Field velocity</option></select></label></div><div class="chartbox"><h3>Full state and sensor-based forecasts</h3><div class="legend"><span style="--c:#73edaa">Full state</span><span style="--c:#edca85">Forecast · 3 sensors</span><span style="--c:#8ebeff">Forecast · 7 sensors</span></div><svg aria-label="Норма полного состояния и нормы прогнозов во времени" class="chart" id="trajectory" role="img" viewbox="0 0 950 340"></svg></div><div class="chartbox"><h3>What the sensors observe</h3><div class="legend"><span style="--c:#73edaa">Full state</span><span style="--c:#edca85">Field · 3 sensors</span><span style="--c:#8ebeff">Field · 7 sensors</span><span style="--c:#fa9f98">Threshold 0.1</span></div><svg aria-label="Полное состояние и показания датчиков во времени" class="chart" id="observations" role="img" viewbox="0 0 950 340"></svg></div><p class="resultline" id="caseinfo">Select a condition to inspect the recorded trajectories.</p><p class="small muted">Sensor signals are the RMS field deviation at observation points divided by the initial full-state norm. Lines show norms, not spatial fields. Equal norms need not mean equal states. The table evaluates errors in the fields and velocities themselves. Graphs are downsampled; the recovery test uses all diagnostic samples.</p></section>
 <section id="bridge"><div class="eyebrow">Specific connections to our programme</div><h2>State, preservation and reconstruction</h2><div class="grid"><article class="card"><div class="eyebrow">TMI</div><h3>A measurement is a separate map</h3><p>Specify the full phase-space state, admissible evolution and observation map separately. Equal observed fields can hide unequal velocities. Preservation of a relation does not ensure preservation of distinctions or reconstructability. See <a href="#ref-S1">S1</a>, <a href="#ref-S2">S2</a> and <a href="#ref-S4">S4</a>.</p></article><article class="card"><div class="eyebrow">FIP</div><h3>Prediction must transfer</h3><p>Freeze a predictor using calibration conditions, then test new amplitudes and profiles. Check conservation separately from return to a reference state. This connects to <a href="#ref-S5">S5 · FIP-12</a>, <a href="#ref-S6">S6 · FIP-15</a> and <a href="#ref-S8">S8</a>.</p></article><article class="card"><div class="eyebrow">IPD</div><h3>Information can be restricted</h3><p>The same synthetic dynamics can be inspected fully or through sparse sensors. Quantify lost predictive information without interpreting it as disappearance of an interaction. See <a href="#ref-S3">S3</a> and <a href="#ref-S7">S7</a>.</p></article></div><div class="note">These are proposed operational correspondences. No theorem equating TMI with DEE is proved here. The numerical experiment introduces no universal physical law.</div></section>
 <section id="limits"><div class="eyebrow">Claim boundary</div><h2>What this test establishes and leaves open</h2><p>The experiment checks finite-horizon numerical reproducibility, sensitivity to spatial resolution and predictive performance under one fixed observation design. It does not establish full nonlinear Einstein–matter stability, global absence of collapse, experimental realizability or a unique physical interpretation of the DEE fields.</p><p>For smooth solutions of this radial reduction, the energy integral E = ∫ r[π²/2 + ρ<sub>r</sub>²/2 + λ(ρ² − ρ<sub>*</sub>²)²/4]dr changes through the boundary term [rπρ<sub>r</sub>]. Neumann boundaries eliminate that continuum flux. For small perturbations our state norm is close to an energy norm, so its failure to decay to 10% in the closed undamped system is expected. This negative result checks the implementation and recovery criterion; it is not a new mechanism or a refutation of DEE.</p><p>Because the original system supplies no positive sustained-recovery cases in this test, binary recovery accuracy alone cannot validate a predictor. Noise, alternative sensor layouts, longer observation windows, different bases, outgoing boundaries and other reference states remain untested. The damped controls do not settle these questions.</p><h3>A concrete discussion with Gerald</h3><p>First agree whether recovery means approach to rest, return to a periodic orbit or local relaxation. Then fix the state norm, permissible boundary energy flux, observation window and horizon. A follow-up should compare larger bases and longer sensor histories on genuinely new perturbations. Helical evolution requires explicitly specified field equations and a solver for the relevant modes.</p></section>
-
 <section id="sources"><div class="eyebrow">References and reproducibility</div><h2>His research and our research</h2><p>References D1–D4 identify the DEE sources. References S1–S8 identify our formal and empirical programme. Contextual citations distinguish borrowed model equations from the new computations.</p><h3>Gerald Dahlberg: DEE</h3><article class="reference" id="ref-D1"><h3>D1 · <a href="https://doi.org/10.5281/zenodo.21477633">Gerald T. Dahlberg Jr. — Dynamic Equilibrium Events in Coupled Toroidal–Helical Transport: A Linearized Einstein Framework for Finite-Separation Equilibria (2026, v2.1)</a></h3><p>Action, field equations, finite branch and local radial stability. No global non-collapse claim is established.</p></article><article class="reference" id="ref-D2"><h3>D2 · <a href="https://doi.org/10.5281/zenodo.22074096">Gerald T. Dahlberg Jr. — Helical Perturbations in Finite-Matter Toroidal–Helical Transport: Nonlinear Distortion, Stability, and Dynamical Recovery (2026)</a></h3><p>Perturbation variables and recovery diagnostics. The paper defines the test framework; it contains no computed stability map.</p></article><article class="reference" id="ref-D3"><h3>D3 · <a href="https://github.com/GeraldDahlbergJr/dee-toroidal-helical-omniverse/blob/79219a39b2a3ccd2b7bdf2b33ba5f735bd79289c/reproduce/evolve_dee_reduced.py">Gerald T. Dahlberg Jr. — Reduced nonlinear DEE matter-evolution code</a></h3><p>Direct numerical starting point. Frozen commit 79219a39b2a3ccd2b7bdf2b33ba5f735bd79289c. Our observation design and prediction tests are separate extensions.</p></article><article class="reference" id="ref-D4"><h3>D4 · <a href="https://doi.org/10.5281/zenodo.24330220">Gerald T. Dahlberg Jr. — Einstein–DEE Run 43: Toroidal–Helical Perturbations, Frozen Numerical Baseline, and Computational Verification (2026)</a></h3><p>Related archival checkpoint. Run 43 was not rerun here and does not provide the new radial-recovery results.</p></article><h3>Our programme: TMI, IPD and FIP</h3><article class="reference" id="ref-S1"><h3>S1 · <a href="https://doi.org/10.5281/zenodo.24453736">Aleksey Salkutsan — Mathematical Abstraction of the Theory of Manifold Interfaces (v1.2)</a></h3><p>Formal definitions, composition and relation preservation. Its application to DEE is an explicitly proposed correspondence.</p></article><article class="reference" id="ref-S2"><h3>S2 · <a href="https://doi.org/10.5281/zenodo.24454162">Aleksey Salkutsan — Theory of Manifold Interfaces, full edition v0.4</a></h3><p>Canonical TMI source. No new Lean proof for DEE is claimed.</p></article><article class="reference" id="ref-S3"><h3>S3 · <a href="https://doi.org/10.5281/zenodo.24943791">Aleksey Salkutsan — Interface Physics Lab: TMI, observability and prediction — three-reader bridge (v0.16.0)</a></h3><p>Archive of IPD-01–190 and FIP-01–118. The present DEE experiment is not part of that historical release.</p></article><article class="reference" id="ref-S4"><h3>S4 · <a href="https://github.com/kernelpanic888/interface-physics-lab/blob/v0.16.0/research/THREE-READER-BRIDGE.md">Three-reader bridge: TMI, observability and prediction</a></h3><p>Separates structural preservation, observational distinguishability and reconstruction. No universal law is asserted.</p></article><article class="reference" id="ref-S5"><h3>S5 · <a href="https://github.com/kernelpanic888/interface-physics-lab/blob/v0.16.0/research/fip/FIP-12-repeated-transfer.md">FIP-12 — Predicting conserved observational directions from one physical operation</a></h3><p>Calibration and held-out repetition methodology on other data. It is not physical validation of DEE.</p></article><article class="reference" id="ref-S6"><h3>S6 · <a href="https://github.com/kernelpanic888/interface-physics-lab/blob/v0.16.0/research/fip/FIP-15-local-transfer.md">FIP-15 — Local interface transfers and a classical conservation diagnostic</a></h3><p>Conditional local/global balance and non-unique flux reconstruction. The PDE energy identity here is a separate standard calculation.</p></article><article class="reference" id="ref-S7"><h3>S7 · <a href="https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/interface-physics-lab/">In Search of the Physics of Interfaces — Interface Physics Lab</a></h3><p>Observability of known physical connections. The present sensor study is synthetic, not an independent physical replication.</p></article><article class="reference" id="ref-S8"><h3>S8 · <a href="https://chertogi-razuma-research.kernelpanic888.chatgpt.site/readers/interface-principle/">The Interface Principle</a></h3><p>Reader on conditional prediction and preservation under repeated operations. Conservation and recovery are separate properties.</p></article><div class="note"><strong>Self-contained reader.</strong> Text, plots, data and the frozen protocol are embedded in the standalone HTML. Public repository and archival links above identify the exact release. No files on the author’s computer are required.</div><details><summary>Full frozen protocol</summary><pre>{
   "frozen_before_execution": true,
   "scope": "Fixed-background radial DEE reduction; original force and boundary stencil; no helical modes or metric evolution.",
