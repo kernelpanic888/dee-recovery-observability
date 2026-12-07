@@ -1,0 +1,12 @@
+{
+  "protocol_sha256": "41e5168a4059e901274f680127a24c733bec0aab633831551050c24622466ae0",
+  "script_sha256": "660ba2eabd6c71fd6f772fead2cee7179d28985fa02e7a6cf07ba4a38d43f7d5",
+  "numpy": "2.0.2",
+  "python": "3.9.6 (default, Oct 19 2026, 19:18:13) \n[Clang 21.0.0 (clang-2100.4.1.1)]",
+  "sensor_window_actual_end": {
+    "401": 0.9974688290990907,
+    "801": 0.9993437705071717,
+    "1601": 0.999367192443809
+  },
+  "note": "Corrected nearest-step sampling at early times to floor sampling, enforcing the original t<=1 window. Final results replace the preliminary nearest-step run. Protocol and heldout set unchanged."
+}

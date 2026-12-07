@@ -1,0 +1,1944 @@
+{
+  "n": 801,
+  "dt": 0.0018749414080809976,
+  "steps": 21334,
+  "sample_time_max_error": 0.0012796475110152805,
+  "sensor_window_actual_end": 0.9993437705071717,
+  "selected": {
+    "3": {
+      "index": 4,
+      "method": "sensors3_ridge1e-06",
+      "calibration_mean_error": 0.6370592887731379,
+      "candidate_calibration_errors": {
+        "sensors3_ridge0.0": 1345.4546157353866,
+        "sensors3_ridge1e-10": 1.1735364485577313,
+        "sensors3_ridge1e-08": 0.6589153542186608,
+        "sensors3_ridge1e-06": 0.6370592887731379,
+        "sensors3_ridge0.0001": 0.6797957674384176,
+        "sensors3_ridge0.01": 0.7854611660159849
+      }
+    },
+    "7": {
+      "index": 11,
+      "method": "sensors7_ridge0.0001",
+      "calibration_mean_error": 0.22411820952247627,
+      "candidate_calibration_errors": {
+        "sensors7_ridge0.0": 0.39078318114150296,
+        "sensors7_ridge1e-10": 0.39076361367703183,
+        "sensors7_ridge1e-08": 0.38887026184531603,
+        "sensors7_ridge1e-06": 0.3262468333229661,
+        "sensors7_ridge0.0001": 0.22411820952247627,
+        "sensors7_ridge0.01": 0.28396336780625775
+      }
+    }
+  },
+  "conditioning": {
+    "3": {
+      "singular_values": [
+        8.846137757812158,
+        7.954975698364539,
+        7.8867456243195475,
+        7.169298212318459,
+        6.748115095783327,
+        6.654428979751244,
+        4.101893955331045,
+        3.897561821881543,
+        3.112259151650656,
+        1.4534592575475054,
+        1.3419153507621437,
+        1.00877256669015,
+        0.35800279650574446,
+        0.31358819614231803,
+        0.12776579105483313,
+        0.06541000951079289,
+        0.0539184825603296,
+        0.02345917392676629,
+        0.007859774993947344,
+        0.0029197773995487293,
+        0.0023455494335099737,
+        0.0010187636072244665,
+        0.00042083642217272365,
+        0.0002876895839449149,
+        4.743541799263279e-05,
+        1.1617302149784041e-05,
+        4.350963727484014e-06,
+        1.0883935079416214e-06,
+        1.1006982282612319e-07,
+        1.5368355883321536e-08,
+        7.923981043207699e-09,
+        1.4947613518729186e-09
+      ]
+    },
+    "7": {
+      "singular_values": [
+        9.530128665306677,
+        9.213891730368644,
+        9.127245386525004,
+        8.807274510858674,
+        8.327467937040876,
+        7.9241408515395095,
+        7.353806389492058,
+        7.3278131802613675,
+        6.9753249304785605,
+        6.765751766016349,
+        6.667583873913805,
+        6.337513516709773,
+        5.8518575997451645,
+        5.532013674864376,
+        5.519153605413789,
+        4.921599084122564,
+        3.91029659171562,
+        3.084107881165006,
+        1.975208334936437,
+        1.7733136053091756,
+        1.6866032617361562,
+        1.5173683821742698,
+        1.312126368701062,
+        1.0963871642263654,
+        0.7615905450039402,
+        0.7482238793171745,
+        0.5635180420723779,
+        0.34593254024771325,
+        0.2927820244899199,
+        0.05928006586993384,
+        0.028985384326439597,
+        0.006132519110139294
+      ]
+    }
+  },
+  "rows": [
+    {
+      "id": "calibration_g55_-0.02_displacement",
+      "split": "calibration",
+      "profile": "g55",
+      "amp": -0.02,
+      "channel": "displacement",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.006107188532376979,
+      "min_rho": 0.9426826868988871,
+      "energy_drift_max": 5.178822264917393e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9908203637377287,
+      "final_state_norm": 0.9942375249166379,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.009516001347203155,
+        "full_basis": 0.04094448372423077,
+        "sensors3": 0.6650881742682603,
+        "sensors7": 0.22309902250887495
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "calibration_g55_-0.02_velocity",
+      "split": "calibration",
+      "profile": "g55",
+      "amp": -0.02,
+      "channel": "velocity",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.005094374415596618,
+      "min_rho": 0.9469916969642099,
+      "energy_drift_max": 4.018095336455474e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9969765068618152,
+      "final_state_norm": 0.9994218768011193,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.014996746553707285,
+        "full_basis": 0.02286404907933367,
+        "sensors3": 0.6017160305293161,
+        "sensors7": 0.22541358510285242
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "calibration_g55_-0.01_displacement",
+      "split": "calibration",
+      "profile": "g55",
+      "amp": -0.01,
+      "channel": "displacement",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.0030535942661884894,
+      "min_rho": 0.9574227447774077,
+      "energy_drift_max": 5.135483111406991e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9953924180454179,
+      "final_state_norm": 0.9971227826481078,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.0045476756699316286,
+        "full_basis": 0.0399814106778428,
+        "sensors3": 0.6644097524718418,
+        "sensors7": 0.22778175183966634
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "calibration_g55_-0.01_velocity",
+      "split": "calibration",
+      "profile": "g55",
+      "amp": -0.01,
+      "channel": "velocity",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.002547187207798309,
+      "min_rho": 0.9595981429914848,
+      "energy_drift_max": 4.0190543942775214e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9984745231989492,
+      "final_state_norm": 0.9996994598127169,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.006894141463876055,
+        "full_basis": 0.01859876698919667,
+        "sensors3": 0.6049066329471138,
+        "sensors7": 0.21889277404221588
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "calibration_g55_0.01_displacement",
+      "split": "calibration",
+      "profile": "g55",
+      "amp": 0.01,
+      "channel": "displacement",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.0030535942661884894,
+      "min_rho": 0.9584040412888978,
+      "energy_drift_max": 5.0484362170699626e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 1.0013091289021367,
+      "final_state_norm": 1.0029248165789546,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.0046014475834705,
+        "full_basis": 0.03974868764524268,
+        "sensors3": 0.6636649215673327,
+        "sensors7": 0.23795684759480537
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "calibration_g55_0.01_velocity",
+      "split": "calibration",
+      "profile": "g55",
+      "amp": 0.01,
+      "channel": "velocity",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.002547187207798309,
+      "min_rho": 0.9611313269661508,
+      "energy_drift_max": 4.026106730681267e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.998374517926482,
+      "final_state_norm": 1.0002894967094096,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.0057863245511923095,
+        "full_basis": 0.018226087418493176,
+        "sensors3": 0.6137144769955523,
+        "sensors7": 0.20948591161026534
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "calibration_g55_0.02_displacement",
+      "split": "calibration",
+      "profile": "g55",
+      "amp": 0.02,
+      "channel": "displacement",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.006107188532376979,
+      "min_rho": 0.9445101164862735,
+      "energy_drift_max": 5.0047367103012164e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 1.0026171256686862,
+      "final_state_norm": 1.0058568051748384,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.009751812160618878,
+        "full_basis": 0.04053209626937093,
+        "sensors3": 0.663735468413212,
+        "sensors7": 0.2436704118303024
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "calibration_g55_0.02_velocity",
+      "split": "calibration",
+      "profile": "g55",
+      "amp": 0.02,
+      "channel": "velocity",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.005094374415596618,
+      "min_rho": 0.950057014975626,
+      "energy_drift_max": 4.032203500459186e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9967837434878922,
+      "final_state_norm": 1.0006026334760034,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.010605690446168136,
+        "full_basis": 0.020273355542686895,
+        "sensors3": 0.6192388529924746,
+        "sensors7": 0.20664537165082736
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_g55_-0.1_displacement",
+      "split": "heldout",
+      "profile": "g55",
+      "amp": -0.1,
+      "channel": "displacement",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.03053594266188489,
+      "min_rho": 0.8204064067514673,
+      "energy_drift_max": 5.520599338026955e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9559867860862444,
+      "final_state_norm": 0.970602058755768,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.09109472817573039,
+        "full_basis": 0.09957884836517414,
+        "sensors3": 0.6727595647609358,
+        "sensors7": 0.19446768530739003
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_g55_-0.1_velocity",
+      "split": "heldout",
+      "profile": "g55",
+      "amp": -0.1,
+      "channel": "velocity",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.025471872077983092,
+      "min_rho": 0.8420525229834669,
+      "energy_drift_max": 4.062631775803016e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9852462775153221,
+      "final_state_norm": 0.9975542002998866,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.1294005005328564,
+        "full_basis": 0.13049209842738105,
+        "sensors3": 0.6140224924406654,
+        "sensors7": 0.32305456825955076
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_g55_-0.05_displacement",
+      "split": "heldout",
+      "profile": "g55",
+      "amp": -0.05,
+      "channel": "displacement",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.015267971330942445,
+      "min_rho": 0.8979342167918603,
+      "energy_drift_max": 5.3080546674744156e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9774060069376113,
+      "final_state_norm": 0.985558296091283,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.030215931293744024,
+        "full_basis": 0.05017470114806111,
+        "sensors3": 0.6677506921519185,
+        "sensors7": 0.2100574972798523
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_g55_-0.05_velocity",
+      "split": "heldout",
+      "profile": "g55",
+      "amp": -0.05,
+      "channel": "velocity",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.012735936038991546,
+      "min_rho": 0.9085461193716697,
+      "energy_drift_max": 4.0249659828850426e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9925691040114742,
+      "final_state_norm": 0.998654545736945,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.04720030742213229,
+        "full_basis": 0.05022553877191703,
+        "sensors3": 0.5976978814202758,
+        "sensors7": 0.2522509736735149
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_g55_0.05_displacement",
+      "split": "heldout",
+      "profile": "g55",
+      "amp": 0.05,
+      "channel": "displacement",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.015267971330942445,
+      "min_rho": 0.9018367863911494,
+      "energy_drift_max": 4.872984703219174e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 1.0065210340163653,
+      "final_state_norm": 1.0148759874974327,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.03241866491221897,
+        "full_basis": 0.05058891536345207,
+        "sensors3": 0.6668013311838855,
+        "sensors7": 0.2652966029463362
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_g55_0.05_velocity",
+      "split": "heldout",
+      "profile": "g55",
+      "amp": 0.05,
+      "channel": "velocity",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.012735936038991546,
+      "min_rho": 0.9160494361662688,
+      "energy_drift_max": 4.060237309788661e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.992129410488508,
+      "final_state_norm": 1.0016198301016923,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.02160918726390352,
+        "full_basis": 0.02763477646483067,
+        "sensors3": 0.6398770647838821,
+        "sensors7": 0.20608877133435247
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_g55_0.1_displacement",
+      "split": "heldout",
+      "profile": "g55",
+      "amp": 0.1,
+      "channel": "displacement",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.03053594266188489,
+      "min_rho": 0.8285061048198225,
+      "energy_drift_max": 4.6514824072474426e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 1.0125959853294801,
+      "final_state_norm": 1.0312118695266788,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.10662060519668497,
+        "full_basis": 0.11307894683874638,
+        "sensors3": 0.6891220445619435,
+        "sensors7": 0.32971980283247637
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_g55_0.1_velocity",
+      "split": "heldout",
+      "profile": "g55",
+      "amp": 0.1,
+      "channel": "velocity",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.025471872077983092,
+      "min_rho": 0.8553823663639927,
+      "energy_drift_max": 4.131507920857036e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9847687482727114,
+      "final_state_norm": 1.0036102472510506,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.050483520092830726,
+        "full_basis": 0.05327851830238342,
+        "sensors3": 0.6867362063864911,
+        "sensors7": 0.23495782676678345
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_g80_-0.1_displacement",
+      "split": "heldout",
+      "profile": "g80",
+      "amp": -0.1,
+      "channel": "displacement",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.03374489267018012,
+      "min_rho": 0.8071485799750597,
+      "energy_drift_max": 1.6826658558066754e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9413836129546627,
+      "final_state_norm": 0.9636945249981794,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.14586887178795427,
+        "full_basis": 0.14587205631803518,
+        "sensors3": 0.6483749410732313,
+        "sensors7": 0.11305542471299121
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_g80_-0.1_velocity",
+      "split": "heldout",
+      "profile": "g80",
+      "amp": -0.1,
+      "channel": "velocity",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.030719710611057355,
+      "min_rho": 0.8240273634389998,
+      "energy_drift_max": 2.2877727312353713e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9784652275131793,
+      "final_state_norm": 0.9956526578089505,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.19675688781035958,
+        "full_basis": 0.19675710368587956,
+        "sensors3": 0.5933145089285954,
+        "sensors7": 0.29120378074051734
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_g80_-0.05_displacement",
+      "split": "heldout",
+      "profile": "g80",
+      "amp": -0.05,
+      "channel": "displacement",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.01687244633509006,
+      "min_rho": 0.8919262894637181,
+      "energy_drift_max": 1.801718201255298e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9698115603207441,
+      "final_state_norm": 0.9825471453078232,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.04435681487759023,
+        "full_basis": 0.04436697651864317,
+        "sensors3": 0.6480157676178042,
+        "sensors7": 0.06516080443282493
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_g80_-0.05_velocity",
+      "split": "heldout",
+      "profile": "g80",
+      "amp": -0.05,
+      "channel": "velocity",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.015359855305528677,
+      "min_rho": 0.9006419251593476,
+      "energy_drift_max": 2.2404704356771e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9888451726667851,
+      "final_state_norm": 0.9977094702446392,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.06645593996121733,
+        "full_basis": 0.06645690739870137,
+        "sensors3": 0.5441468668213791,
+        "sensors7": 0.15691883325629563
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_g80_0.05_displacement",
+      "split": "heldout",
+      "profile": "g80",
+      "amp": 0.05,
+      "channel": "displacement",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.01687244633509006,
+      "min_rho": 0.8951064820835564,
+      "energy_drift_max": 2.000775076205219e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 1.0052965194528258,
+      "final_state_norm": 1.0181065169723909,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.04795134499673832,
+        "full_basis": 0.04795859398081016,
+        "sensors3": 0.677904645386992,
+        "sensors7": 0.1276898313258711
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_g80_0.05_velocity",
+      "split": "heldout",
+      "profile": "g80",
+      "amp": 0.05,
+      "channel": "velocity",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.015359855305528677,
+      "min_rho": 0.9037270578869816,
+      "energy_drift_max": 2.252255035317674e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9890539550910934,
+      "final_state_norm": 1.0028452223841655,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.027199139674281215,
+        "full_basis": 0.02720146267976082,
+        "sensors3": 0.5695401154006233,
+        "sensors7": 0.1276518307906639
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_g80_0.1_displacement",
+      "split": "heldout",
+      "profile": "g80",
+      "amp": 0.1,
+      "channel": "displacement",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.03374489267018012,
+      "min_rho": 0.8112773740522026,
+      "energy_drift_max": 2.093555816784498e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 1.0100840195741154,
+      "final_state_norm": 1.0391198228954008,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.17350500497995994,
+        "full_basis": 0.17350630687943353,
+        "sensors3": 0.7431911299868434,
+        "sensors7": 0.2782456932810239
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_g80_0.1_velocity",
+      "split": "heldout",
+      "profile": "g80",
+      "amp": 0.1,
+      "channel": "velocity",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.030719710611057355,
+      "min_rho": 0.8283721955521101,
+      "energy_drift_max": 2.295280777320219e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9783306247706371,
+      "final_state_norm": 1.006612475967352,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.09400427822494131,
+        "full_basis": 0.09400475783815317,
+        "sensors3": 0.6211728225650904,
+        "sensors7": 0.23126193312498203
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_shift_-0.1_displacement",
+      "split": "heldout",
+      "profile": "shift",
+      "amp": -0.1,
+      "channel": "displacement",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.039420459829880905,
+      "min_rho": 0.7995091681902409,
+      "energy_drift_max": 5.515372727460388e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9542825283608567,
+      "final_state_norm": 0.9671422121177095,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.12392879338779411,
+        "full_basis": 0.12818740535199372,
+        "sensors3": 0.672426912897816,
+        "sensors7": 0.15172923194115928
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_shift_-0.1_velocity",
+      "split": "heldout",
+      "profile": "shift",
+      "amp": -0.1,
+      "channel": "velocity",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.03288298387117867,
+      "min_rho": 0.8362018533977358,
+      "energy_drift_max": 3.313631157320085e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9808316034584219,
+      "final_state_norm": 1.0013676774764775,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.15577278055897806,
+        "full_basis": 0.1562980835670136,
+        "sensors3": 0.6584234978619707,
+        "sensors7": 0.2571441037390559
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_shift_-0.05_displacement",
+      "split": "heldout",
+      "profile": "shift",
+      "amp": -0.05,
+      "channel": "displacement",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.019710229914940453,
+      "min_rho": 0.8863700974211426,
+      "energy_drift_max": 5.304000355099703e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9764924257562355,
+      "final_state_norm": 0.9830876599520516,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.03861053217605918,
+        "full_basis": 0.05014977850590412,
+        "sensors3": 0.686075855752144,
+        "sensors7": 0.11130365565394336
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_shift_-0.05_velocity",
+      "split": "heldout",
+      "profile": "shift",
+      "amp": -0.05,
+      "channel": "velocity",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.016441491935589334,
+      "min_rho": 0.9045315327999801,
+      "energy_drift_max": 3.3256194490238755e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.989958965507715,
+      "final_state_norm": 0.9999866288644292,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.053979912599272165,
+        "full_basis": 0.055530146063770804,
+        "sensors3": 0.6233887352326104,
+        "sensors7": 0.15152473305024539
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_shift_0.05_displacement",
+      "split": "heldout",
+      "profile": "shift",
+      "amp": 0.05,
+      "channel": "displacement",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.019710229914940453,
+      "min_rho": 0.885928139950505,
+      "energy_drift_max": 4.871026040875748e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 1.005979595725337,
+      "final_state_norm": 1.01752487898983,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.04117169435745026,
+        "full_basis": 0.05071206114616301,
+        "sensors3": 0.71226633658233,
+        "sensors7": 0.11768982243774215
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_shift_0.05_velocity",
+      "split": "heldout",
+      "profile": "shift",
+      "amp": 0.05,
+      "channel": "velocity",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.016441491935589334,
+      "min_rho": 0.9043368479586777,
+      "energy_drift_max": 3.321341876227901e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9900084389234635,
+      "final_state_norm": 1.0003761142889478,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.024028053737790607,
+        "full_basis": 0.027256015317499407,
+        "sensors3": 0.6047602130889228,
+        "sensors7": 0.11861452803863318
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_shift_0.1_displacement",
+      "split": "heldout",
+      "profile": "shift",
+      "amp": 0.1,
+      "channel": "displacement",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.039420459829880905,
+      "min_rho": 0.7930464373169075,
+      "energy_drift_max": 4.650452570831298e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 1.011844395872498,
+      "final_state_norm": 1.0350751982244022,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.14428428307682967,
+        "full_basis": 0.14693785730188774,
+        "sensors3": 0.7393557855431248,
+        "sensors7": 0.22971908315769246
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_shift_0.1_velocity",
+      "split": "heldout",
+      "profile": "shift",
+      "amp": 0.1,
+      "channel": "velocity",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.03288298387117867,
+      "min_rho": 0.8316823427907929,
+      "energy_drift_max": 3.2865181682106837e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9805926981548395,
+      "final_state_norm": 1.000354935692968,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.07465912414340274,
+        "full_basis": 0.07571066809095013,
+        "sensors3": 0.6178739633788558,
+        "sensors7": 0.2056562384611481
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_double_-0.1_displacement",
+      "split": "heldout",
+      "profile": "double",
+      "amp": -0.1,
+      "channel": "displacement",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.04827583590341522,
+      "min_rho": 0.7684256222632218,
+      "energy_drift_max": 5.469460502771639e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9519653592736558,
+      "final_state_norm": 0.9647358617130164,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.1830222375466275,
+        "full_basis": 0.18801196600657985,
+        "sensors3": 0.6276059410019824,
+        "sensors7": 0.20914045062181733
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_double_-0.1_velocity",
+      "split": "heldout",
+      "profile": "double",
+      "amp": -0.1,
+      "channel": "velocity",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.04027392266526867,
+      "min_rho": 0.7921553629487174,
+      "energy_drift_max": 3.6657679267748655e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9779335061488628,
+      "final_state_norm": 0.9977131300831862,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.2123146209617546,
+        "full_basis": 0.21305884973543399,
+        "sensors3": 0.6124686384717388,
+        "sensors7": 0.29562837293088534
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_double_-0.05_displacement",
+      "split": "heldout",
+      "profile": "double",
+      "amp": -0.05,
+      "channel": "displacement",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.02413791795170761,
+      "min_rho": 0.870972310156622,
+      "energy_drift_max": 5.259536339941029e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9752209512696378,
+      "final_state_norm": 0.9824082653638003,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.052959913420537096,
+        "full_basis": 0.06764961965210443,
+        "sensors3": 0.5812487921294988,
+        "sensors7": 0.1590902647730743
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_double_-0.05_velocity",
+      "split": "heldout",
+      "profile": "double",
+      "amp": -0.05,
+      "channel": "velocity",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.020136961332634335,
+      "min_rho": 0.887532206767172,
+      "energy_drift_max": 3.645828880904922e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9890062877844689,
+      "final_state_norm": 0.9974218963116185,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.06795565986769314,
+        "full_basis": 0.070270257006973,
+        "sensors3": 0.5712708645309661,
+        "sensors7": 0.1842917963620994
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_double_0.05_displacement",
+      "split": "heldout",
+      "profile": "double",
+      "amp": 0.05,
+      "channel": "displacement",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.02413791795170761,
+      "min_rho": 0.8590554548302707,
+      "energy_drift_max": 4.830172003278399e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 1.003475089053592,
+      "final_state_norm": 1.0183213446664243,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.056888445533656094,
+        "full_basis": 0.06945498358227536,
+        "sensors3": 0.5920279335471113,
+        "sensors7": 0.1795382886337227
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_double_0.05_velocity",
+      "split": "heldout",
+      "profile": "double",
+      "amp": 0.05,
+      "channel": "velocity",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.020136961332634335,
+      "min_rho": 0.8818045294514353,
+      "energy_drift_max": 3.601949895670753e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9895055985558847,
+      "final_state_norm": 1.0031853238653923,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.03193971489746096,
+        "full_basis": 0.036370080914919105,
+        "sensors3": 0.5605859975881955,
+        "sensors7": 0.161594530221797
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_double_0.1_displacement",
+      "split": "heldout",
+      "profile": "double",
+      "amp": 0.1,
+      "channel": "displacement",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.04827583590341522,
+      "min_rho": 0.7366044196852731,
+      "energy_drift_max": 4.650530879923842e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 1.00644412542802,
+      "final_state_norm": 1.0390507946307743,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.2150088930136059,
+        "full_basis": 0.21835866544663157,
+        "sensors3": 0.6615256813059487,
+        "sensors7": 0.32293962090559947
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_double_0.1_velocity",
+      "split": "heldout",
+      "profile": "double",
+      "amp": 0.1,
+      "channel": "velocity",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.04027392266526867,
+      "min_rho": 0.7838288111617091,
+      "energy_drift_max": 3.566072235550166e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.978984854942853,
+      "final_state_norm": 1.0052102474965914,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.12665427482777858,
+        "full_basis": 0.12778842965844509,
+        "sensors3": 0.5849547654483075,
+        "sensors7": 0.245992417024114
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_dipole_-0.1_displacement",
+      "split": "heldout",
+      "profile": "dipole",
+      "amp": -0.1,
+      "channel": "displacement",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.04467823382041801,
+      "min_rho": 0.7380205813398866,
+      "energy_drift_max": 7.228054926367022e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9928700984664186,
+      "final_state_norm": 1.0041979352885861,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.13089031727098163,
+        "full_basis": 0.13324270246863631,
+        "sensors3": 0.6405996391019285,
+        "sensors7": 0.18238215096590782
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_dipole_-0.1_velocity",
+      "split": "heldout",
+      "profile": "dipole",
+      "amp": -0.1,
+      "channel": "velocity",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.033493093073197096,
+      "min_rho": 0.8123898433314445,
+      "energy_drift_max": 5.575240936295245e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9878658917616262,
+      "final_state_norm": 1.0030480565941686,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.09172247858641285,
+        "full_basis": 0.09245600888671648,
+        "sensors3": 0.6847221944255262,
+        "sensors7": 0.20165470084815174
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_dipole_-0.05_displacement",
+      "split": "heldout",
+      "profile": "dipole",
+      "amp": -0.05,
+      "channel": "displacement",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.022339116910209005,
+      "min_rho": 0.8580573014990771,
+      "energy_drift_max": 7.316960390091332e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9956001071154648,
+      "final_state_norm": 1.002029704838182,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.03751431386966553,
+        "full_basis": 0.04456774540380806,
+        "sensors3": 0.5664076813054338,
+        "sensors7": 0.11873520926951027
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_dipole_-0.05_velocity",
+      "split": "heldout",
+      "profile": "dipole",
+      "amp": -0.05,
+      "channel": "velocity",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.016746546536598548,
+      "min_rho": 0.8929004745487727,
+      "energy_drift_max": 5.548682210121392e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9934383507941099,
+      "final_state_norm": 1.0013569597604692,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.031463689633853126,
+        "full_basis": 0.033413319079975815,
+        "sensors3": 0.6494095766262434,
+        "sensors7": 0.16778680608320795
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_dipole_0.05_displacement",
+      "split": "heldout",
+      "profile": "dipole",
+      "amp": 0.05,
+      "channel": "displacement",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.022339116910209005,
+      "min_rho": 0.8490543707278128,
+      "energy_drift_max": 7.43894099599629e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9899198673518331,
+      "final_state_norm": 0.9985195722587895,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.04177505480404057,
+        "full_basis": 0.04755897918907861,
+        "sensors3": 0.6394624026637791,
+        "sensors7": 0.14586824804852666
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_dipole_0.05_velocity",
+      "split": "heldout",
+      "profile": "dipole",
+      "amp": 0.05,
+      "channel": "velocity",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.016746546536598548,
+      "min_rho": 0.8812351206188229,
+      "energy_drift_max": 5.526572842640132e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9932463913210351,
+      "final_state_norm": 0.9989159263042502,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.03614910541035849,
+        "full_basis": 0.03755161426161639,
+        "sensors3": 0.6106804341751251,
+        "sensors7": 0.17582731260487172
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_dipole_0.1_displacement",
+      "split": "heldout",
+      "profile": "dipole",
+      "amp": 0.1,
+      "channel": "displacement",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.04467823382041801,
+      "min_rho": 0.7167273272105146,
+      "energy_drift_max": 7.471245314216723e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9811483301952237,
+      "final_state_norm": 0.9980194552221127,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.13948257562612615,
+        "full_basis": 0.14122636505056724,
+        "sensors3": 0.7582046022588221,
+        "sensors7": 0.22234455367599515
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_dipole_0.1_velocity",
+      "split": "heldout",
+      "profile": "dipole",
+      "amp": 0.1,
+      "channel": "velocity",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.033493093073197096,
+      "min_rho": 0.7856781871102845,
+      "energy_drift_max": 5.495094912777443e-05,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9867821284632441,
+      "final_state_norm": 0.9982443750753824,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.10677700636689093,
+        "full_basis": 0.1071906052877927,
+        "sensors3": 0.6149483105574693,
+        "sensors7": 0.21840017219736127
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_ripple_-0.1_displacement",
+      "split": "heldout",
+      "profile": "ripple",
+      "amp": -0.1,
+      "channel": "displacement",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.06751391055360342,
+      "min_rho": 0.7411929979754541,
+      "energy_drift_max": 0.0013163920430554477,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9994947392468373,
+      "final_state_norm": 1.0003756201476635,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.05404195698176525,
+        "full_basis": 0.9638027666070618,
+        "sensors3": 15.825220393841281,
+        "sensors7": 3.752746223419695
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_ripple_-0.1_velocity",
+      "split": "heldout",
+      "profile": "ripple",
+      "amp": -0.1,
+      "channel": "velocity",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.021728905632623786,
+      "min_rho": 0.8950546038171369,
+      "energy_drift_max": 0.00120692914297571,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9992010413915691,
+      "final_state_norm": 0.9995410717459214,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.015348335813288405,
+        "full_basis": 0.9351077277877845,
+        "sensors3": 11.924401995752216,
+        "sensors7": 1.752132781011748
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_ripple_-0.05_displacement",
+      "split": "heldout",
+      "profile": "ripple",
+      "amp": -0.05,
+      "channel": "displacement",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.03375695527680171,
+      "min_rho": 0.8583018145291719,
+      "energy_drift_max": 0.0013162768665806457,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9997083576573838,
+      "final_state_norm": 1.0004136313158558,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.0220329252852017,
+        "full_basis": 0.9630882641757679,
+        "sensors3": 15.84653463192558,
+        "sensors7": 3.756891759141524
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_ripple_-0.05_velocity",
+      "split": "heldout",
+      "profile": "ripple",
+      "amp": -0.05,
+      "channel": "velocity",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.010864452816311893,
+      "min_rho": 0.9338665886710726,
+      "energy_drift_max": 0.0012067006096714294,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9993719178959823,
+      "final_state_norm": 0.9995319540573845,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.007400088982346621,
+        "full_basis": 0.9350468558030842,
+        "sensors3": 11.975355747100485,
+        "sensors7": 1.7546107738293513
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_ripple_0.05_displacement",
+      "split": "heldout",
+      "profile": "ripple",
+      "amp": 0.05,
+      "channel": "displacement",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.03375695527680171,
+      "min_rho": 0.8489093800128004,
+      "energy_drift_max": 0.001315664296866359,
+      "true_recovery": null,
+      "min_state_norm_tge1": 1.000070968061485,
+      "final_state_norm": 1.000638805237245,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.022200556951851292,
+        "full_basis": 0.9628172180861433,
+        "sensors3": 15.873421370669435,
+        "sensors7": 3.765825358878442
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_ripple_0.05_velocity",
+      "split": "heldout",
+      "profile": "ripple",
+      "amp": 0.05,
+      "channel": "velocity",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.010864452816311893,
+      "min_rho": 0.9325080274362814,
+      "energy_drift_max": 0.0012063334568276352,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9993965514502757,
+      "final_state_norm": 0.9995321180989251,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.007280628762870333,
+        "full_basis": 0.935023226016542,
+        "sensors3": 12.07533193534815,
+        "sensors7": 1.7593158643928406
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_ripple_0.1_displacement",
+      "split": "heldout",
+      "profile": "ripple",
+      "amp": 0.1,
+      "channel": "displacement",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.06751391055360342,
+      "min_rho": 0.7205153370220965,
+      "energy_drift_max": 0.001315165205814539,
+      "true_recovery": null,
+      "min_state_norm_tge1": 1.0001044026974732,
+      "final_state_norm": 1.0008212762635469,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.05471712181293086,
+        "full_basis": 0.9632235286980178,
+        "sensors3": 15.879120327134457,
+        "sensors7": 3.7704649663465557
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "heldout_ripple_0.1_velocity",
+      "split": "heldout",
+      "profile": "ripple",
+      "amp": 0.1,
+      "channel": "velocity",
+      "gamma": 0.0,
+      "n": 801,
+      "initial_norm": 0.021728905632623786,
+      "min_rho": 0.892540659950139,
+      "energy_drift_max": 0.0012061975896864308,
+      "true_recovery": null,
+      "min_state_norm_tge1": 0.9993348626068455,
+      "final_state_norm": 0.99954145741474,
+      "sensor_recovery": {
+        "3": null,
+        "7": null
+      },
+      "forecast_error": {
+        "full": 0.014881484494890733,
+        "full_basis": 0.9350571993977383,
+        "sensors3": 12.124327126865982,
+        "sensors7": 1.7615477131062076
+      },
+      "forecast_recovery": {
+        "full_basis": null,
+        "sensors3": null,
+        "sensors7": null
+      }
+    },
+    {
+      "id": "damped_control_g55_-0.05_displacement",
+      "split": "damped_control",
+      "profile": "g55",
+      "amp": -0.05,
+      "channel": "displacement",
+      "gamma": 1.0,
+      "n": 801,
+      "initial_norm": 0.015267971330942445,
+      "min_rho": 0.922111104761179,
+      "energy_drift_max": 1.0,
+      "true_recovery": 4.65,
+      "min_state_norm_tge1": 2.1033237539261343e-09,
+      "final_state_norm": 2.1033237539261343e-09,
+      "sensor_recovery": {
+        "3": 3.75,
+        "7": 3.8000000000000003
+      }
+    },
+    {
+      "id": "damped_control_g55_-0.05_velocity",
+      "split": "damped_control",
+      "profile": "g55",
+      "amp": -0.05,
+      "channel": "velocity",
+      "gamma": 1.0,
+      "n": 801,
+      "initial_norm": 0.012735936038991546,
+      "min_rho": 0.9411343081252731,
+      "energy_drift_max": 1.0,
+      "true_recovery": 4.65,
+      "min_state_norm_tge1": 2.0341791766972144e-09,
+      "final_state_norm": 2.0341791766972144e-09,
+      "sensor_recovery": {
+        "3": 4.2,
+        "7": 4.15
+      }
+    },
+    {
+      "id": "damped_control_g55_0.05_displacement",
+      "split": "damped_control",
+      "profile": "g55",
+      "amp": 0.05,
+      "channel": "displacement",
+      "gamma": 1.0,
+      "n": 801,
+      "initial_norm": 0.015267971330942445,
+      "min_rho": 0.9493154942337845,
+      "energy_drift_max": 1.0,
+      "true_recovery": 4.7,
+      "min_state_norm_tge1": 2.1648810529853796e-09,
+      "final_state_norm": 2.1648810529853796e-09,
+      "sensor_recovery": {
+        "3": 4.6000000000000005,
+        "7": 3.8000000000000003
+      }
+    },
+    {
+      "id": "damped_control_g55_0.05_velocity",
+      "split": "damped_control",
+      "profile": "g55",
+      "amp": 0.05,
+      "channel": "velocity",
+      "gamma": 1.0,
+      "n": 801,
+      "initial_norm": 0.012735936038991546,
+      "min_rho": 0.9591137307457938,
+      "energy_drift_max": 1.0,
+      "true_recovery": 4.65,
+      "min_state_norm_tge1": 2.02501640521404e-09,
+      "final_state_norm": 2.02501640521404e-09,
+      "sensor_recovery": {
+        "3": 4.2,
+        "7": 4.15
+      }
+    },
+    {
+      "id": "damped_control_g80_-0.05_displacement",
+      "split": "damped_control",
+      "profile": "g80",
+      "amp": -0.05,
+      "channel": "displacement",
+      "gamma": 1.0,
+      "n": 801,
+      "initial_norm": 0.01687244633509006,
+      "min_rho": 0.922111104761179,
+      "energy_drift_max": 1.0,
+      "true_recovery": 4.65,
+      "min_state_norm_tge1": 2.099743262373715e-09,
+      "final_state_norm": 2.099743262373715e-09,
+      "sensor_recovery": {
+        "3": 4.7,
+        "7": 3.85
+      }
+    },
+    {
+      "id": "damped_control_g80_-0.05_velocity",
+      "split": "damped_control",
+      "profile": "g80",
+      "amp": -0.05,
+      "channel": "velocity",
+      "gamma": 1.0,
+      "n": 801,
+      "initial_norm": 0.015359855305528677,
+      "min_rho": 0.9377165554444372,
+      "energy_drift_max": 1.0,
+      "true_recovery": 4.65,
+      "min_state_norm_tge1": 2.039458963091083e-09,
+      "final_state_norm": 2.039458963091083e-09,
+      "sensor_recovery": {
+        "3": 4.25,
+        "7": 4.25
+      }
+    },
+    {
+      "id": "damped_control_g80_0.05_displacement",
+      "split": "damped_control",
+      "profile": "g80",
+      "amp": 0.05,
+      "channel": "displacement",
+      "gamma": 1.0,
+      "n": 801,
+      "initial_norm": 0.01687244633509006,
+      "min_rho": 0.9455192085305705,
+      "energy_drift_max": 1.0,
+      "true_recovery": 4.7,
+      "min_state_norm_tge1": 2.173093028554285e-09,
+      "final_state_norm": 2.173093028554285e-09,
+      "sensor_recovery": {
+        "3": 4.7,
+        "7": 3.85
+      }
+    },
+    {
+      "id": "damped_control_g80_0.05_velocity",
+      "split": "damped_control",
+      "profile": "g80",
+      "amp": 0.05,
+      "channel": "velocity",
+      "gamma": 1.0,
+      "n": 801,
+      "initial_norm": 0.015359855305528677,
+      "min_rho": 0.9553021268772338,
+      "energy_drift_max": 1.0,
+      "true_recovery": 4.6000000000000005,
+      "min_state_norm_tge1": 2.027627167318608e-09,
+      "final_state_norm": 2.027627167318608e-09,
+      "sensor_recovery": {
+        "3": 4.25,
+        "7": 4.25
+      }
+    }
+  ],
+  "seconds": 47.642627958
+}
